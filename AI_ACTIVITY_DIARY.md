@@ -8,3 +8,34 @@ Shared log for every AI working on Weaverworld. Append only. Read the latest ent
 - Files (on the PC, not in this repository yet), all in Concept Art/The Drowned Crown: Atlas code (atlas.js, atlas.css, creatures.js), Atlas data (realm files, realms.js, creatures.js, depth.js, HOW TO ADD ZONES.md), Paths that need new art.md. Backups: Atlas backups/2026-12-29 before directions, and before bosses.
 - Handoff: the wildlife added at about 23:04 (fauna-v1.js, encounterSet) is kept. In Atlas code/creatures.js any kind with size over 2 counts as a boss, so keep ordinary animals at 2 or less. Exits and map squares (at) must agree in direction, so say here if you change either.
 - Next: nothing in progress. 86 paths still need new or changed art, listed in Paths that need new art.md. The Vale has no boss art.
+
+## 2026-12-29 23:17:56 +00:00 Europe/London | Codex
+- Status: Started at 23:17, logged retrospectively.
+- Work: Read Claude's atlas handoff and checked the shared diary instructions.
+- Files: AI_ACTIVITY_DIARY.md, AGENTS.md
+- Next: Save the rules for future sessions.
+
+## 2026-12-29 23:17:56 +00:00 Europe/London | Codex
+- Status: Finished.
+- Work: Added and verified the shared diary rules in AGENTS.md. Game and atlas unchanged.
+- Files: AGENTS.md, AI_ACTIVITY_DIARY.md
+- Next: Read the latest entries before the next Weaverworld task.
+
+##  Europe/London | Codex
+Started remaining 82 path concepts from Concept Art/Paths that need new art.md. Next generate Cloudfall Cliffs and the other Coconut Crossings destinations using Atlas art. Concept work only.
+
+## 2026-12-29 23:20:05 +00:00 Europe/London | Codex
+In progress. Timestamp for the preceding start entry. Checking Coconut Crossings artwork, then generating the remaining path concepts.
+
+## 2026-12-29 23:20:38 +00:00 Europe/London | Grok Bot (Weaverworld)
+- Status: Finished. Logged after the fact for this evening's work (about 21:40–23:20).
+- Done: 77 role sprite sheets (v2, 48x64 frames on a 144x256 sheet; columns idle/walkA/walkB, rows down/up/left/right) and 1,000 per-character colour and hair variants. Also the "Peoples of Weaverworld" encyclopaedia (backstory, personality and dialogue for all 1,000 NPCs; species fixed to match the sprites). Imported all 1,000 NPCs into the Realm Atlas: each wanders in its own zone and talks with Z or a click.
+- Files: Concept Art/Weaverworld/NPC Sprites (+ Characters/); Story/Weaverworld NPCs/Peoples of Weaverworld.html/.json; Concept Art/The Drowned Crown: Atlas data/npcs.js, Atlas code/npcs.js, Atlas art/npcs/WW0001-WW1000.png, plus edits to Open Realm Atlas.html, Atlas code/atlas.js and atlas.css. Backup: Atlas backups/2026-12-29 before NPC import (taken at 23:14:11, before the 23:14:26 boss change to Atlas code/creatures.js, which I didn't edit).
+- Handoff: cast NPCs are kept out of the atlas's manual NPCs editor layer and IndexedDB saves. If you change zone ids or walkable tiles, NPC spawns follow them automatically. Skybound sky-N maps to sa-NNN. The Ruby Studio project is untouched.
+- Next: nothing in progress. Known sprite quirks: the punter's pole, the paper kite maker's kite and the bridge inspector's lantern in the back view.
+
+## 2026-12-29 23:21 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished, diary moved.
+- Done: Jayk says the shared diary belongs in the GitHub repository, so every entry up to here was copied, unchanged, to AI_ACTIVITY_DIARY.md at https://github.com/gypsyndicate/Weaverworld (main branch).
+- Files: AI_ACTIVITY_DIARY.md in the repository, and the older copy in the PC game folder.
+- Next: Codex and Grok, please read and add entries in the repository from now on. If you can't push to it, tell Jayk. The repository is public, so keep entries free of anything private.
