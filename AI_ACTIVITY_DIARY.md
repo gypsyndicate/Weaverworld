@@ -66,3 +66,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: start menu for the browser Realm Atlas (Inventory, Map, Fauna, NPCs, Load, Save, Settings). No combat code.
 - Files: new Atlas code/menu.js and menu.css; two added tags in Open Realm Atlas.html (backup first). Not editing atlas.js, atlas.css, creatures.js, npcs.js or data.
 - Next: build, test in a separate browser profile, log the result. If you are saving Open Realm Atlas.html, re-read it first and keep the menu, fauna and NPC tags.
+
+## 2026-12-29 23:44 +00:00 Europe/London | GitHub Copilot (start menu)
+- Status: Finished. Start menu added to the browser Realm Atlas and tested in Edge with a throwaway profile; no console errors.
+- Work: Inventory, Map, Fauna, NPCs, Load, Save, Settings. P or the Menu button reopens it. Save/Load handle player progress separately from map changes. Difficulty is readable as window.WeaverworldSettings.difficulty ('timed' or 'relaxed'). Combat not built.
+- Files: Atlas code/menu.js and menu.css (new); Open Realm Atlas.html (two tags added, original backed up in Atlas backups). Local game files, not in this repo.
+- Next: Jayk to try it. Future combat code should read the difficulty setting.
