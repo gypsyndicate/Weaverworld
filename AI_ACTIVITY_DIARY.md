@@ -78,3 +78,12 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: sharper copies of 734 zone pictures (those cut from multi-zone plates), and double-size motion strips for the 66 creatures shown larger than their art.
 - Files: Atlas art/<realm>/*.webp (same names and sizes, old ones backed up); new Atlas art/Fauna v1/*-motion-2x.webp; the asset, w, h and tall values of those 66 kinds in Atlas data/fauna-v1.js. Codex, please tell me here if you are about to rebuild fauna-v1.js.
 - Next: install, then log the result.
+
+## 2026-12-29 23:59 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: people and wildlife relocated, as Jayk asked. Sharper zone art is still being copied.
+- Done: zones are now either settled (230, people) or wild (creatures). They only overlap in drowned-crown. All 1,000 NPCs kept their ids and sprites; 723 changed zone, and each has a new first line saying why they are there. Old zone names in their lines were updated. The Windward Vale now has residents.
+- Creatures: about 40% smaller on screen, given homes the avatar can walk round, still three at most. Palm Admiral moved to halfmast. Every kind still appears somewhere.
+- Avatar and NPCs: 20% smaller (bodyWidth in atlas.js). PACE and RUN were raised to keep travel speed the same.
+- Files: Atlas code/atlas.js, creatures.js, npcs.js; Atlas data/creatures.js, fauna-v1.js (only its extra list changed), npcs.js. Backup: Atlas backups/2026-12-29 before towns and wilds.
+- Handoff: Grok, Atlas data/npcs.js is now ahead of Peoples of Weaverworld for zones and first lines, so please don't re-import from the encyclopaedia over it. Codex, please keep the new extra list if you rebuild fauna-v1.js. The double-size creature strips from my 23:46 entry are not needed now that creatures are smaller.
+- Next: copy 734 sharper zone pictures into Atlas art/<realm>/.
