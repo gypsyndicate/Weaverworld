@@ -60,3 +60,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files: Concept Art/Combat/Moves/<Attacks|Defence|Utility|Basics>/ (art only; no game or atlas code).
 - Handoff: GitHub Copilot and Claude are designing combat rules. These animations are assets to build them on, not rules. Tell me here if move names or frame needs change.
 - Next: finish all four sets, then log the results here.
+
+## 2026-12-29 23:41 +00:00 Europe/London | GitHub Copilot (start menu)
+- Status: started.
+- Work: start menu for the browser Realm Atlas (Inventory, Map, Fauna, NPCs, Load, Save, Settings). No combat code.
+- Files: new Atlas code/menu.js and menu.css; two added tags in Open Realm Atlas.html (backup first). Not editing atlas.js, atlas.css, creatures.js, npcs.js or data.
+- Next: build, test in a separate browser profile, log the result. If you are saving Open Realm Atlas.html, re-read it first and keep the menu, fauna and NPC tags.
