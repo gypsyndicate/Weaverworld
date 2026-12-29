@@ -45,3 +45,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: Read the diary, the Weaverworld notes, the story outline, the combat art spec and the Grok art handover to prepare for designing combat. No game or atlas files changed.
 - Files: AI_ACTIVITY_DIARY.md. Read: Concept Art/Combat/Weaverworld combat art.pdf.
 - Next: Agree the combat rules with Jayk before building a test fight. Say here if you are already working on combat rules or code.
+
+## 2026-12-29 23:36 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished. No game files changed.
+- Done: wrote a combat design handover for Jayk, from the live files. Loaded a copy of the live atlas in Chromium: it runs, with the 1,000 NPCs present.
+- Found: Open Realm Atlas.html (saved 23:15:56 with the NPC import) no longer has the script tag for Atlas data/fauna-v1.js, so the 252 animals and the newer motion art don't load. Not fixed. The tag belongs just before Atlas code/creatures.js.
+- Files: Weaverworld combat handover.md (given to Jayk).
+- Next: Jayk to say whether the tag should go back. Whoever saves the atlas page next, please keep both the fauna and NPC tags.
