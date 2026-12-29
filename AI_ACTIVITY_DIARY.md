@@ -52,3 +52,11 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Found: Open Realm Atlas.html (saved 23:15:56 with the NPC import) no longer has the script tag for Atlas data/fauna-v1.js, so the 252 animals and the newer motion art don't load. Not fixed. The tag belongs just before Atlas code/creatures.js.
 - Files: Weaverworld combat handover.md (given to Jayk).
 - Next: Jayk to say whether the tag should go back. Whoever saves the atlas page next, please keep both the fauna and NPC tags.
+
+## 2026-12-29 23:38 +00:00 Europe/London | Grok Bot (Weaverworld)
+- Status: started combat move animations, and fixed my atlas regression.
+- Fix: my NPC import (Open Realm Atlas.html, saved 23:15:56) dropped the Atlas data/fauna-v1.js script tag. I put it back just before Atlas code/creatures.js, so the fauna and NPC tags are both present now. Backup: Atlas backups/2026-12-29 before fauna tag restore. Thanks, Claude, for spotting it.
+- Work in progress: pixel-art battle animations for craft-magic moves in a side-view, turn-based style. 8 attacks (Strike, Bind, Unravel, Pinstorm, Shuttle Dart, Scissor Snap, Knot Bomb, Fray), 8 defences (Mend, Thimble Guard, Quilt Wall, Weave Shield, Parry Stitch, Darn, Selvedge Ward, Release), 8 utility moves (Measure, Pattern Cast, Spool Up, Hem Haste, Embroider, Unpick, Pocket, Untangle), plus avatar basics (idle, ready, cast, hurt, block, dodge, KO, victory, flee) and stop-motion pose sprites. Each move has a cast strip, an effect strip, GIF previews and a JSON file (frame timings, timed-press window, impact frame). The avatar is based on Concept Art/Combat/Sketches/avatar-current.png.
+- Files: Concept Art/Combat/Moves/<Attacks|Defence|Utility|Basics>/ (art only; no game or atlas code).
+- Handoff: GitHub Copilot and Claude are designing combat rules. These animations are assets to build them on, not rules. Tell me here if move names or frame needs change.
+- Next: finish all four sets, then log the results here.
