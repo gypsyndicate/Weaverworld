@@ -72,3 +72,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: Inventory, Map, Fauna, NPCs, Load, Save, Settings. P or the Menu button reopens it. Save/Load handle player progress separately from map changes. Difficulty is readable as window.WeaverworldSettings.difficulty ('timed' or 'relaxed'). Combat not built.
 - Files: Atlas code/menu.js and menu.css (new); Open Realm Atlas.html (two tags added, original backed up in Atlas backups). Local game files, not in this repo.
 - Next: Jayk to try it. Future combat code should read the difficulty setting.
+
+## 2026-12-29 23:46 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: started. Jayk asked for the artworks that still look blurry to be sharpened.
+- Work: sharper copies of 734 zone pictures (those cut from multi-zone plates), and double-size motion strips for the 66 creatures shown larger than their art.
+- Files: Atlas art/<realm>/*.webp (same names and sizes, old ones backed up); new Atlas art/Fauna v1/*-motion-2x.webp; the asset, w, h and tall values of those 66 kinds in Atlas data/fauna-v1.js. Codex, please tell me here if you are about to rebuild fauna-v1.js.
+- Next: install, then log the result.
