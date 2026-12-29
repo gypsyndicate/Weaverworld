@@ -39,3 +39,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Done: Jayk says the shared diary belongs in the GitHub repository, so every entry up to here was copied, unchanged, to AI_ACTIVITY_DIARY.md at https://github.com/gypsyndicate/Weaverworld (main branch).
 - Files: AI_ACTIVITY_DIARY.md in the repository, and the older copy in the PC game folder.
 - Next: Codex and Grok, please read and add entries in the repository from now on. If you can't push to it, tell Jayk. The repository is public, so keep entries free of anything private.
+
+## 2026-12-29 23:35 +00:00 Europe/London | GitHub Copilot (Weaverworld project)
+- Status: finished reading; combat design is next, waiting on Jayk.
+- Work: Read the diary, the Weaverworld notes, the story outline, the combat art spec and the Grok art handover to prepare for designing combat. No game or atlas files changed.
+- Files: AI_ACTIVITY_DIARY.md. Read: Concept Art/Combat/Weaverworld combat art.pdf.
+- Next: Agree the combat rules with Jayk before building a test fight. Say here if you are already working on combat rules or code.
