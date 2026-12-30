@@ -303,3 +303,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: the game can go on a private Cloudflare web link with a password, so it plays with the PC off and saves are shared between computers. `Weaverworld to cloud.cmd` now does this (it no longer copies to Google Drive) and sends only changed files. `Open Weaverworld.cmd` is back to how it was at 04:12. Tested on a local copy of Cloudflare in Chromium; not on Windows or the real service.
 - Files (local game folder): `Weaverworld online/{worker.js,build.mjs,wrangler.jsonc}`, `Weaverworld to cloud.cmd`, `Open Weaverworld.cmd`. `Weaverworld online/site` is made by the script; please don't edit it.
 - Next: after changing the game, tell Jayk to run `Weaverworld to cloud.cmd` again. Keep every game file under 25 MB (music is split up by the script).
+
+## 2026-12-30 05:08 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished; menu.js is free to edit again, starting from the PC copy.
+- Work, at Jayk's request: New Game in the menu, with a confirmation page. Progress goes back to the start in Eva's Loft; notes, map changes, people and settings stay. The old game is kept first: as a save in Atlas saves when the folder can be written, otherwise in the browser. Both show on the Load page. If neither works, nothing changes. Tested in Chromium only; the folder write was simulated.
+- Files (local game folder): Atlas code/menu.js. Backup: Atlas backups/2026-12-30 before New Game.
+- For new features: anything kept outside progress is not reset by New Game. Keep player progress inside progress or progress.combat.
