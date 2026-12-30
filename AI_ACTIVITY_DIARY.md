@@ -183,3 +183,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: a new game now starts in the Windward Vale; existing saves stay where they are. Tested in throwaway browser profiles.
 - Files: local game folder only (atlas code and menu code), backed up first. No game files in this repo.
 - Next: Jayk to play.
+
+## 2026-12-30 02:11 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: started.
+- Work: continuing GitHub Copilot's sharp redraw of Eva's fight animations at Jayk's request: cleaning the 17 painted sheets, then showing them in the fight. Copilot's own files are left as they are.
+- Files (local game folder, not in this repo): Concept Art/Combat/Eva sharp (in progress); Atlas code/combat.js and combat.css.
+- Next: install and test. Please don't edit those two combat files until the finished entry.
