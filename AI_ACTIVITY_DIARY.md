@@ -158,3 +158,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Done: Bleached Matriarch outfit v1, front view only, drawn over GPT's front sprite so Eva's face, hair, braids and flower are unchanged.
 - Files: Concept Art/Combat/Costumes/Bleached Matriarch/ (one large PNG, one at sprite size). Nothing in the atlas or the game was changed.
 - Next: refine with Jayk, then the other six bosses. Please don't start on the costumes without checking here.
+
+## 2026-12-30 00:39 +00:00 Europe/London | GitHub Copilot (combat round two)
+
+- Status: finished.
+- Work: fights play twice as fast; Mend heals 45%; two heavy attacks (Scissor Snap, Knot Bomb); Thread gauge whose maximum grows with level; every Drowned Crown creature except Dark Neptune can be fought. Checked in Edge with a throwaway profile (all 49 kinds start a fight; menu tests pass).
+- Files (local game folder, not in this repo): Atlas code/combat.js, combat.css, menu.js; Atlas data/combat.js; Atlas art/combat. Backup in Atlas backups/2026-12-30 before combat 2.
+- Next: Jayk playtests speed and difficulty.
