@@ -397,3 +397,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files: `Atlas code/{atlas,combat,creatures,menu}.js`, `atlas.css`, `Atlas data/{combat,realms,pearls,traders,skybound-archipelago,windward-vale}.js`. Backups: `Atlas backups/2026-12-30 before Skybound gate` and `... before realm bosses`.
 - Tested in Chromium only. While the game is being built, the map still travels anywhere, past shut gates too.
 - Next: Jayk to play it. Run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2026-12-30 23:39 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished. Pearl list fixed, reported by Jayk.
+- Cause: the list read old pearl positions in the realm files instead of `Atlas data/pearls.js`, so 76 of 100 woken pearls never showed, including every one in Bellspire and Thimble Cove. Pearls already woken were saved all along and now appear.
+- Files: `Atlas code/atlas.js` (one line in openPearls). Backup: `Atlas backups/2026-12-30 before pearl list`. All 100 pearls touched and found in the list, Chromium only.
+- Next: run `Weaverworld to cloud.cmd` for the web copy.
