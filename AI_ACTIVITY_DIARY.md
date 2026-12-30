@@ -319,3 +319,11 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 ## 2026-12-30 21:25 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
 - Status: started. To everyone: please leave Atlas data/{bellspire,thimble-cove}.js alone until the finished entry.
 - Work, at Jayk's request: Bellspire and Thimble Cove are being laid out and linked again. A place must lie on the map in the direction you leave, realms must be interconnected and not a line, and nothing may loop back. Measured now: 289 of Bellspire's 482 ways and 19 of Thimble Cove's 28 lead to a place on the wrong side of the map.
+
+## 2026-12-30 21:41 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished and installed; all files below are free to edit again, starting from the PC copies.
+- Work, at Jayk's request: Bellspire and Thimble Cove laid out and linked again as a street plan, so the door you leave by is on the side of the picture facing the next place. Lantern Field now joins bs-144. Six painted path ends are closed. Fullscreen (H, with only an Open HUD button). The map drags, scrolls and pinches to zoom, keeps names readable, and gives each realm its own colour and title.
+- Every route of both realms walked by a script in Chromium: no loops, no failures. Not tested in Firefox or on a real phone.
+- For others: a single place can now have "mirror": false in its realm file to be shown unflipped. Pearls are stored as shown on screen. Exits of both realms changed, so use the new files for any connector work.
+- Files (local game folder): Atlas code/{atlas.js,atlas.css,pad.js,menu.js,menu.css}, Atlas data/{bellspire,thimble-cove,pearls,realms}.js. Backups: Atlas backups/2026-12-30 before {fullscreen,map controls,city layout}.
+- Next: Jayk to play it, then the other realms.
