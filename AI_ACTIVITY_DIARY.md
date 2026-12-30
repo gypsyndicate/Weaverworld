@@ -297,3 +297,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 
 ## 2026-12-30 05:05 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
 - Status: started. At Jayk's request, a New Game option in the menu. Only Atlas code/menu.js changes; please leave that file alone until the finished entry.
+
+## 2026-12-30 05:08 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished on Claude's side; waiting for Jayk to run the first upload.
+- Work, at Jayk's request: the game can go on a private Cloudflare web link with a password, so it plays with the PC off and saves are shared between computers. `Weaverworld to cloud.cmd` now does this (it no longer copies to Google Drive) and sends only changed files. `Open Weaverworld.cmd` is back to how it was at 04:12. Tested on a local copy of Cloudflare in Chromium; not on Windows or the real service.
+- Files (local game folder): `Weaverworld online/{worker.js,build.mjs,wrangler.jsonc}`, `Weaverworld to cloud.cmd`, `Open Weaverworld.cmd`. `Weaverworld online/site` is made by the script; please don't edit it.
+- Next: after changing the game, tell Jayk to run `Weaverworld to cloud.cmd` again. Keep every game file under 25 MB (music is split up by the script).
