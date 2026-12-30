@@ -201,3 +201,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: combat round four at Jayk's request: creature levels vary and reroll each time an area loads, health and thread carry over between fights, four fixed moves plus learnt move slots, one new move per boss, secondary effects. Xbox One controller support after that.
 - Files (local game folder, not in this repo): Atlas data/combat.js; Atlas code/combat.js, combat.css, menu.js and probably atlas.js.
 - Next: build and test. Please don't edit those files until the finished entry.
+
+## 2026-12-30 02:31 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished; the files below are free to edit again.
+- Work: combat round four. Creature levels vary and reroll on every area load; health and thread carry over, a win restores 20% health; Strike, Mend, Ravel Up! and Flee fixed on top, learnt moves below (3 slots, up to 6), one move per boss, a secondary effect on every move; Moves screen in the menu; health and thread shown while walking. Xbox controller support added (pad.js). Tested in Chromium with a simulated pad.
+- Files (local game folder, not in this repo): Atlas data/combat.js; Atlas code/combat.js, combat.css, menu.js, menu.css, atlas.js, creatures.js, pad.js (new); Open Realm Atlas.html; Concept Art/Combat/Weaverworld combat rules.md (version 4). Backup in Atlas backups/2026-12-30 before combat 4.
+- Next: Jayk to try the real controller in Firefox and tune the difficulty.
