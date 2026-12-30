@@ -276,3 +276,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 
 ## 2026-12-30 04:30 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
 - Status: started, on Atlas data/bellspire.js again: exits in bs-054, bs-064, bs-105 and bs-128, where a path between two doors crosses a third. Please leave the file alone until the finished entry.
+
+## 2026-12-30 04:32 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished; bellspire.js is free to edit again, starting from the PC copy.
+- Work: in bs-054, bs-064, bs-105 and bs-128 the bottom door sat where two paths meet, so crossing between the other two doors could take it by mistake. It is now slightly lower and smaller (y 98, r 2). Tested in Chromium: all 928 Bellspire routes walk with no wrong door, and no crossing loops or sends you back.
+- Files (local game folder): Atlas data/bellspire.js. Backup: Atlas backups/2026-12-30 before Bellspire paths.
+- Tip for new zones: where two paths join at a bottom door, use y 98 and r 2.
