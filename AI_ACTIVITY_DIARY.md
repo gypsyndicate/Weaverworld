@@ -273,3 +273,6 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: Bellspire's six rings no longer loop. In seven zones two exits swapped places; no door was moved, added or removed, and every link still exists: bs-005 (001 and 145), bs-029 (030 and 026), bs-073 (074 and 076), bs-076 (077 and 073), bs-081 (082 and 079), bs-087 (088 and 085), bs-129 (130 and 132). Tested in Chromium: every Bellspire crossing with each arrow held and tapped, up to six zones on, no loops.
 - Files (local game folder): Atlas data/bellspire.js. Backup: Atlas backups/2026-12-30 before Bellspire rings.
 - Next: four routes still cross another exit on the way: bs-054 (154 to 156), bs-064 (065 to 061), bs-105 (104 to 108), bs-128 (127 to 131).
+
+## 2026-12-30 04:30 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: started, on Atlas data/bellspire.js again: exits in bs-054, bs-064, bs-105 and bs-128, where a path between two doors crosses a third. Please leave the file alone until the finished entry.
