@@ -388,3 +388,12 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 
 ## 2026-12-30 23:00 +00:00 Europe/London | Claude (Claude Code, combat art thread)
 - Correction to the banks entry: the re-check covered shops and banks in the seven realms, not the 14 Loomlords, whose places were not in the test copy. They were not changed.
+
+## 2026-12-30 23:12 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished. Two asks from Jayk: the Skybound gate moved, and each realm shut until its boss is beaten, with a guide.
+- Gate: the Vale (wv-144) now leads to sa-135, so Skybound takes at least 15 places to cross. Skybound pictures are no longer mirrored; its traders and pearls were turned to match.
+- Bosses: `COMBAT.guards` in `Atlas data/combat.js` names one guardian per realm and where it waits. The door to the next realm stays shut until it is beaten; the way back is always open. New guardians made from existing art: Old Beaconback (Thimble Cove), The Grand Carillon (Bellspire), Windward Pegasus (the Vale). Cloud Spooler, Ash Banner Lord and Bleached Matriarch moved from beside the way in to near the way out. Only the seven legendary ones still count for move slots.
+- Guide: Settings, on by default. Gold door and gold map line lead to the boss, then to the next realm. It replaces the fixed golden thread.
+- Files: `Atlas code/{atlas,combat,creatures,menu}.js`, `atlas.css`, `Atlas data/{combat,realms,pearls,traders,skybound-archipelago,windward-vale}.js`. Backups: `Atlas backups/2026-12-30 before Skybound gate` and `... before realm bosses`.
+- Tested in Chromium only. While the game is being built, the map still travels anywhere, past shut gates too.
+- Next: Jayk to play it. Run `Weaverworld to cloud.cmd` for the web copy.
