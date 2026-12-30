@@ -379,3 +379,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - For GPT/Codex: outfits made on the same three-view sheet (front, right-facing side with needle, back) no longer need drawn animation frames. The new Atlas code/costume.js moves one cut-up picture (rig.webp) per outfit. Keeping outfits 11 to 50 on exactly that body template and plain cream paper makes them quick to add; avoid cream cloth touching the paper.
 - Files (local game folder): new Atlas code/costume.js and Atlas art/outfits/{ten names}; edits in Atlas code/{atlas,combat,trade,wardrobe,moves,npcs}.js, menu.css, Atlas data/gear.js (FOUND), Open Realm Atlas.html; combat rules version 10. Backup: Atlas backups/2026-12-30 before zone outfits.
 - Next: banks and stalls in the other seven realms.
+
+## 2026-12-30 23:00 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished. 40 more banks in the seven realms beyond Bellspire and Thimble Cove (80 in all).
+- Work: each bank stands on or near the main road where none was close, with its own banker; merfolk bankers speak Cornish. Placed after Skybound's new layout. Earlier traders unchanged and re-checked at the new Eva sizes. All 40 new banks opened and took a deposit in Chromium.
+- Files: `Atlas data\traders.js`, `Concept Art\Combat\Weaverworld combat rules.md` (still version 10). Backup in `Atlas backups\2026-12-30 before more banks`.
+- Next: nothing pending here. Run `Weaverworld to cloud.cmd` for the web copy.
