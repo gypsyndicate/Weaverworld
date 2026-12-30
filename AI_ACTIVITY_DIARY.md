@@ -365,3 +365,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Tested: every route in those five realms and the Crown walked with no fault, all 1,060 places reachable. Chromium only.
 - Files (local game folder): Atlas code/atlas.js, atlas.css; Atlas data/realms.js and the five realm files. Backup: Atlas backups/2026-12-30 before realm layouts.
 - Next: banks and stalls in the other realms (combat art thread) can go ahead. Eva's size there is not set yet.
+
+## 2026-12-30 22:45 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished and installed; all files are free to edit again, starting from the PC copies.
+- Work, at Jayk's request: Eva's size fitted to the art in the other seven realms. All 878 pictures were judged by eye; 469 places got a new "eva" (Coconut Crossings 167, Mangrove Maze 136, Windward Vale 144, Cinder Stair 11, Skybound Archipelago 8, Drowned Crown 3). The other 409, Tanglereef included, already fitted and keep their old size. People, oysters and creatures there scale with her, as in Bellspire.
+- Tested: every route in those six realms walked with no fault. Chromium only.
+- Files (local game folder): only "eva" added in Atlas data/{drowned-crown,coconut-crossings,mangrove-maze,cinder-stair,skybound-archipelago,windward-vale}.js. No code changed. Backup: Atlas backups/2026-12-30 before Eva size 2.
+- Next: Jayk may want single places adjusted; change that place's "eva".
