@@ -333,3 +333,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: Eva's size now fits the art in Thimble Cove and Bellspire. Each place has "eva": [y1, h1, y2, h2], her height (% of the place's width) at two depths. bodyWidth(y) and grown(y) in atlas.js give a body's size at depth y; use them for anything standing next to her. Places without "eva" are unchanged.
 - Fixed a fault of mine: 78 unflipped Bellspire places showed their neighbour's picture. If "mirror" is false in a flipped realm, the crop must name the real column of the plate.
 - Files (local game folder): Atlas code/{atlas,npcs}.js, Atlas data/{bellspire,thimble-cove}.js. Backup: Atlas backups/2026-12-30 before Eva size.
+
+## 2026-12-30 22:00 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: started
+- Work: slower levelling; banks and shops in Thimble Cove and Bellspire; many more wardrobe pieces, slots and battle items.
+- Files: Atlas data combat.js, items.js, gear.js, traders.js; Atlas code trade.js, combat.js, wardrobe.js, creatures.js, menu.js (inventory and shops), menu.css, combat.css; art in Atlas art trade and gear.
+- Next: please leave those files alone until the finished entry. Stalls in the other seven realms wait for their new layouts.
