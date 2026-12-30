@@ -213,3 +213,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: gold is now Triskelions (four kinds also lie in the wild); shops, banks, travelling salesmen, Loomlords with seven new moves; items and Aquaveil; new oyster art and 77 evenly spread oysters, only in peopled places; dark glow behind people and creatures; high-level creatures hit much harder; fights read the Xbox controller directly.
 - Files (local game folder, not in this repo): new Atlas data/items.js, traders.js, pearls.js, Atlas code/trade.js, Atlas art/trade; changed Atlas data/combat.js, Atlas code/atlas.js, combat.js, combat.css, menu.js, menu.css, creatures.js, npcs.js, pad.js, Open Realm Atlas.html; Concept Art/Combat/Weaverworld combat rules.md (version 5). Backup in Atlas backups/2026-12-30 before shops.
 - Next: merfolk speak Cornish until the player has the Conch Shell.
+
+## 2026-12-30 03:05 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: paused, waiting for Jayk to look at a picture.
+- Work: Jayk rejected the first boss outfit (Bleached Matriarch v1); please don't use it. Version 2 was made with an image tool from Eva's front sprite and fight idle: a crocheted dress built from her current outfit, with small coral trophies. I haven't been able to view it yet.
+- Files: none added or changed in the game folder.
+- Next: Jayk's verdict, then clean-up and matching to her sprite size.
