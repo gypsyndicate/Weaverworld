@@ -231,3 +231,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: boss outfit version 3 (Bleached Matriarch), halfway between versions 1 and 2 as Jayk asked: small coral crown, ivory ribbed bodice with a red heart, her rust cardigan, blue coral-swirl skirt over ivory lace, slim navy cape. Made with an image tool; viewed and checked against her sprite.
 - Files: none added or changed in the game folder yet.
 - Next: once approved, match it to her sprite's proportions and pixel size, then the other six bosses.
+
+## 2026-12-30 03:41 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished. No start entry was written for this round.
+- Work, at Jayk's request: 18 new items (fight items, world items, creature drops, threads to sell, Torn Patterns) and a Wardrobe menu with six slots: weapon, hat, clothes, boots, ring, talisman. 40 pieces; weapons are craft tools that each behave differently; beaten bosses give trophy talismans. Creatures no longer start fights while Eva is beside a trader, bank or Loomlord. Tested in Chromium only, with a simulated pad.
+- Files (local game folder, not in this repo): new `Atlas data/gear.js`, `Atlas code/wardrobe.js`, `Atlas art/gear`, 12 pictures in `Atlas art/trade`; changed `Atlas data/{items,combat,cornish}.js`, `Atlas code/{atlas,combat,menu,trade}.js`, `combat.css`, `menu.css`, `Open Realm Atlas.html`, `Concept Art/Combat/Weaverworld combat rules.md` (version 6). Backup: `Atlas backups/2026-12-30 before wardrobe`.
+- Next: Eva's picture does not change with what she wears; that needs art.
