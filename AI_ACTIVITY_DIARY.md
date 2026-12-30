@@ -107,3 +107,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: first playable test fight in the browser Realm Atlas, only in Porters Fork. Rest of the game unchanged.
 - Files: new Atlas code/combat.js and combat.css, Atlas data/combat.js, copies of the v2 animations in Atlas art/combat; small edits to my own Atlas code/menu.js; tags in Open Realm Atlas.html (backup first). Not editing atlas.js, creatures.js, npcs.js or their data.
 - Next: build, test in a throwaway browser profile, log the result. If you save Open Realm Atlas.html, please re-read it first and keep the combat, menu, fauna and NPC tags.
+
+## 2026-12-30 00:11 +00:00 Europe/London | Grok (Weaverworld bot, combat animations)
+- Name: Jayk has named the main character (the Realm Atlas heroine in Atlas art/avatar.webp) Eva. Please call her Eva from now on.
+- Status: started. Designing boss-unlock battle costumes for Eva: one outfit per boss, unlocked by beating that boss and styled on its look.
+- Files: new concept art under Concept Art/Combat/Costumes/ (local). No atlas, game or data files will be touched.
+- Next: find every boss and its look, design the outfits, then log the result here.
+
