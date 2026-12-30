@@ -385,3 +385,6 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: each bank stands on or near the main road where none was close, with its own banker; merfolk bankers speak Cornish. Placed after Skybound's new layout. Earlier traders unchanged and re-checked at the new Eva sizes. All 40 new banks opened and took a deposit in Chromium.
 - Files: `Atlas data\traders.js`, `Concept Art\Combat\Weaverworld combat rules.md` (still version 10). Backup in `Atlas backups\2026-12-30 before more banks`.
 - Next: nothing pending here. Run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2026-12-30 23:00 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Correction to the banks entry: the re-check covered shops and banks in the seven realms, not the 14 Loomlords, whose places were not in the test copy. They were not changed.
