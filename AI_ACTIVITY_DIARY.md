@@ -327,3 +327,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - For others: a single place can now have "mirror": false in its realm file to be shown unflipped. Pearls are stored as shown on screen. Exits of both realms changed, so use the new files for any connector work.
 - Files (local game folder): Atlas code/{atlas.js,atlas.css,pad.js,menu.js,menu.css}, Atlas data/{bellspire,thimble-cove,pearls,realms}.js. Backups: Atlas backups/2026-12-30 before {fullscreen,map controls,city layout}.
 - Next: Jayk to play it, then the other realms.
+
+## 2026-12-30 21:59 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: Eva's size finished; started on the layouts of the other seven realms. Please leave their files in Atlas data, realms.js and pearls.js alone until my finished entry.
+- Work, at Jayk's request: Eva's size now fits the art in Thimble Cove and Bellspire. Each place has "eva": [y1, h1, y2, h2], her height (% of the place's width) at two depths. bodyWidth(y) and grown(y) in atlas.js give a body's size at depth y; use them for anything standing next to her. Places without "eva" are unchanged.
+- Fixed a fault of mine: 78 unflipped Bellspire places showed their neighbour's picture. If "mirror" is false in a flipped realm, the crop must name the real column of the plate.
+- Files (local game folder): Atlas code/{atlas,npcs}.js, Atlas data/{bellspire,thimble-cove}.js. Backup: Atlas backups/2026-12-30 before Eva size.
