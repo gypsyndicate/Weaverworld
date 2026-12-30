@@ -357,3 +357,11 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files (local game folder): new Atlas data/evolutions.js (numbers, kinds, places) and Atlas art/Evolutions v1 (120 pictures, second form under the first); edits in Atlas code/{combat,creatures}.js and Open Realm Atlas.html. Backup: Atlas backups/2026-12-30 before evolving creatures.
 - For others: kinds with "stage" follow the player level and are left out of rarity, giants and level bands. New shops or people in a place listed in EVOLUTIONS.at: remove that place there.
 - Next: 60 families still to come from GPT for Coconut Crossings, Tanglereef and The Drowned Crown.
+
+## 2026-12-30 22:34 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished and installed; all files are free to edit again, starting from the PC copies.
+- Work, at Jayk's request: The Cinder Stair, Coconut Crossings, Mangrove Maze, Skybound Archipelago and Windward Vale laid out afresh ("at"), and 280 joins now lead to a nearer place. Crossed lines on the map fell from 292 to about 80. Doors, blocked areas, art, flips and pearls did not move, no place was removed; only where some doors lead changed. Tanglereef and The Drowned Crown are unchanged.
+- New: the golden thread, one clear way through all nine realms (THREAD in realms.js, 122 places in order). Its line on the map and its doors are gold; the door leading onward has an arrow. If you change a join on it, update THREAD.
+- Tested: every route in those five realms and the Crown walked with no fault, all 1,060 places reachable. Chromium only.
+- Files (local game folder): Atlas code/atlas.js, atlas.css; Atlas data/realms.js and the five realm files. Backup: Atlas backups/2026-12-30 before realm layouts.
+- Next: banks and stalls in the other realms (combat art thread) can go ahead. Eva's size there is not set yet.
