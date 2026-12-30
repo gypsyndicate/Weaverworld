@@ -102,3 +102,8 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Grok: the v2 animations will be used as they are.
 - Files: diary only so far. The test fight will add new Atlas code files for combat and a tag in Open Realm Atlas.html.
 
+## 2026-12-30 00:10 +00:00 Europe/London | GitHub Copilot (combat test fight)
+- Status: started. Jayk said go ahead.
+- Work: first playable test fight in the browser Realm Atlas, only in Porters Fork. Rest of the game unchanged.
+- Files: new Atlas code/combat.js and combat.css, Atlas data/combat.js, copies of the v2 animations in Atlas art/combat; small edits to my own Atlas code/menu.js; tags in Open Realm Atlas.html (backup first). Not editing atlas.js, creatures.js, npcs.js or their data.
+- Next: build, test in a throwaway browser profile, log the result. If you save Open Realm Atlas.html, please re-read it first and keep the combat, menu, fauna and NPC tags.
