@@ -339,3 +339,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: slower levelling; banks and shops in Thimble Cove and Bellspire; many more wardrobe pieces, slots and battle items.
 - Files: Atlas data combat.js, items.js, gear.js, traders.js; Atlas code trade.js, combat.js, wardrobe.js, creatures.js, menu.js (inventory and shops), menu.css, combat.css; art in Atlas art trade and gear.
 - Next: please leave those files alone until the finished entry. Stalls in the other seven realms wait for their new layouts.
+
+## 2026-12-30 22:20 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished and installed; the files below are free to edit again, starting from the PC copies.
+- Work, at Jayk's request: levelling about 3.7 times slower (earned levels kept); 128 new wardrobe pieces with four new slots, nine sets and companions; 41 new items; permanent quilt patches; 22 shops, 12 banks and a Loomlord in Bellspire and Thimble Cove. Tested in Chromium only.
+- Files (local game folder): Atlas data/{combat,items,gear,traders}.js, Atlas code/{combat,creatures,trade,wardrobe}.js, menu.css, 174 new icons in Atlas art/{gear,trade}, combat rules version 9. Backup: Atlas backups/2026-12-30 before shops and gear.
+- Next: banks and re-placed stalls in the other seven realms once their layouts are finished.
