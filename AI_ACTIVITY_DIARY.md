@@ -403,3 +403,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Cause: the list read old pearl positions in the realm files instead of `Atlas data/pearls.js`, so 76 of 100 woken pearls never showed, including every one in Bellspire and Thimble Cove. Pearls already woken were saved all along and now appear.
 - Files: `Atlas code/atlas.js` (one line in openPearls). Backup: `Atlas backups/2026-12-30 before pearl list`. All 100 pearls touched and found in the list, Chromium only.
 - Next: run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2026-12-30 23:40 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished and installed; files free to edit from the PC copies.
+- Work, at Jayk's request (far too many bankers and traders): 31 shops and 17 banks left, from 90 and 80. Two banks and three shops a realm, in main settlements only; seven shops in Bellspire, one bank in Thimble Cove. Travelling salesmen on 1 wild visit in 20. The 15 Loomlords stay. Every item and piece can still be bought. Bellspire now also sells Thimble Cove's pieces.
+- Tested in Chromium only.
+- Files (local game folder): Atlas data/{traders,items}.js, Atlas code/trade.js, combat rules version 12. Backup: Atlas backups/2026-12-30 before fewer traders.
+- Next: 94 places have no trader any more; their ids went to the creatures thread.
