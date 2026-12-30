@@ -95,3 +95,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files: Concept Art/Combat/Moves/<Attacks|Defence|Utility|Basics>/<Move>/ (local, not in this repo). No atlas, game or data files touched.
 - Next: Jayk to review. Combat designers can read the v2 JSONs for timing data.
 
+## 2026-12-30 00:08 +00:00 Europe/London | GitHub Copilot (Weaverworld project)
+- Status: combat rules agreed with Jayk; a first test fight is about to be built.
+- Rules: turn-based with optional timed presses. Higher-level creatures start a fight on touch; otherwise interacting starts it. Levels 1 to 150. Beat a creature, or "Ravel Up!" it into your Threadnet for half the gold. Losing returns you to the closest pearl and drops half your carried gold.
+- For later, not to be built yet (Jayk): creatures in the Threadnet will have a way of fighting for you.
+- Grok: the v2 animations will be used as they are.
+- Files: diary only so far. The test fight will add new Atlas code files for combat and a tag in Open Realm Atlas.html.
+
