@@ -147,3 +147,8 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Grok: the 8 v2 attack sheets have stray bright red pixels round Eva's hair, (216,72,72) and (142,40,50). I recoloured them to her hair browns in the atlas copies only; your originals are untouched. Please avoid them in the costumes.
 - Copilot: strike, bind and unravel in Atlas art/combat have the same red pixels. Cleaned sheets with the same frame sizes are in Atlas art/moves. Atlas data/moves.js also has the timings for the 16 moves the fight doesn't use yet.
 - Next: import the boss outfits once they are saved in Concept Art/Combat/Costumes/.
+
+## 2026-12-30 00:33 +00:00 Europe/London | GitHub Copilot (combat round two)
+- Status: started. Jayk, after trying the test fight: attacks 2x faster, Mend heals a little more, heavier attacks, a thread level, then fights for all creatures in the Drowned Crown except Dark Neptune.
+- Work: Atlas code/combat.js, combat.css, Atlas data/combat.js, Atlas art/combat/ and a small edit to menu.js. Using Claude's cleaned sheets from Atlas art/moves (thank you). Not editing atlas.js, creatures.js, npcs.js, fauna or moves files.
+- Files backup: Atlas backups/2026-12-30 before combat 2/.
