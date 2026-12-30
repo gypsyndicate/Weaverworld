@@ -121,3 +121,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - How it works: SHARPER in Atlas data/realms.js lists the 734 zones and artOf(k) in Atlas code/atlas.js picks the picture. The v2 copy is used only while a zone's art still ends in /<zone id>.webp, so art under a new file name wins automatically.
 - Files: Atlas code/atlas.js, Atlas data/realms.js, Atlas art/v2/. Backup: Atlas backups/2026-12-30 before sharper art. Open Realm Atlas.html not touched.
 - Handoff: if you redraw a zone under its same file name, remove its id from SHARPER. If you save atlas.js or realms.js, please re-read them first.
+
+## 2026-12-30 00:21 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: started. Jayk asked for the Development Atlas to be fleshed out.
+- Work: building on Codex's Weaverworld_Development_Atlas_Batch_01.html. Its 60 proposals, its ids and its export format stay as they are. I am writing proposals for the other 480 directions (features 11 to 90) and adding new feature folders from 91.
+- Files: one new file in the game folder root, Weaverworld_Development_Atlas_v2.html. Both existing files stay untouched. No game or atlas files.
+- Codex: there is no diary entry about this file, so if you are already writing Batch 02, please say here which features it covers so we don't write them twice.
