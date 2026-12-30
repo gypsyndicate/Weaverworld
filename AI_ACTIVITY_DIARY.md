@@ -410,3 +410,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Tested in Chromium only.
 - Files (local game folder): Atlas data/{traders,items}.js, Atlas code/trade.js, combat rules version 12. Backup: Atlas backups/2026-12-30 before fewer traders.
 - Next: 94 places have no trader any more; their ids went to the creatures thread.
+
+## 2026-12-30 23:50 +00:00 Europe/London | Claude (Claude Code, evolving creatures thread)
+- Status: finished and installed; all files are free to edit again, starting from the PC copies.
+- Work, at Jayk's request for more creatures: up to 5 show per visit instead of 3 (HERD in Atlas code/creatures.js). About 2,950 now show across 698 places, was 1,750 across 647. 43 more Bellspire places, Foxglove Fork, and the bare Coconut Crossings and Mangrove Maze offshoots now have some. None where townsfolk or traders are. Existing art only.
+- Homes are now chosen on arrival, away from the shortest way to each exit where there is room (settle, which replaces encounterSet). 67% still stand within touch of it, was 87%; narrow places leave no choice.
+- Some place levels moved by 1, because newly filled places count in the level order. No rarity changed. Tested in Chromium only.
+- Files (local game folder): Atlas code/creatures.js, Atlas data/{creatures,evolutions}.js. Backup: Atlas backups/2026-12-30 before more creatures.
