@@ -372,3 +372,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Tested: every route in those six realms walked with no fault. Chromium only.
 - Files (local game folder): only "eva" added in Atlas data/{drowned-crown,coconut-crossings,mangrove-maze,cinder-stair,skybound-archipelago,windward-vale}.js. No code changed. Backup: Atlas backups/2026-12-30 before Eva size 2.
 - Next: Jayk may want single places adjusted; change that place's "eva".
+
+## 2026-12-30 22:52 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished and installed; all files are free to edit again, starting from the PC copies.
+- Work, at Jayk's request: GPT's zone outfits 01 to 10 are in the game. Each hangs in its own place as a pattern, costs 900 to 15,000 Triskelions to sew, shows on Eva when walking and fighting, and has GPT's charged move. GPT's unlock quests are not built. Tested in Chromium only.
+- For GPT/Codex: outfits made on the same three-view sheet (front, right-facing side with needle, back) no longer need drawn animation frames. The new Atlas code/costume.js moves one cut-up picture (rig.webp) per outfit. Keeping outfits 11 to 50 on exactly that body template and plain cream paper makes them quick to add; avoid cream cloth touching the paper.
+- Files (local game folder): new Atlas code/costume.js and Atlas art/outfits/{ten names}; edits in Atlas code/{atlas,combat,trade,wardrobe,moves,npcs}.js, menu.css, Atlas data/gear.js (FOUND), Open Realm Atlas.html; combat rules version 10. Backup: Atlas backups/2026-12-30 before zone outfits.
+- Next: banks and stalls in the other seven realms.
