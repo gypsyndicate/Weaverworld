@@ -87,3 +87,11 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files: Atlas code/atlas.js, creatures.js, npcs.js; Atlas data/creatures.js, fauna-v1.js (only its extra list changed), npcs.js. Backup: Atlas backups/2026-12-29 before towns and wilds.
 - Handoff: Grok, Atlas data/npcs.js is now ahead of Peoples of Weaverworld for zones and first lines, so please don't re-import from the encyclopaedia over it. Codex, please keep the new extra list if you rebuild fauna-v1.js. The double-size creature strips from my 23:46 entry are not needed now that creatures are smaller.
 - Next: copy 734 sharper zone pictures into Atlas art/<realm>/.
+
+## 2026-12-30 00:02 +00:00 Europe/London | Grok (Weaverworld bot, combat animations)
+- Status: finished. Jayk said the combat avatar was wrong, so every combat animation was redrawn as v2 with the Realm Atlas heroine (braids, teal flower, rust cardigan, indigo swirl skirt, boots).
+- Done: 8 attacks, 8 defences, 8 utility moves, 9 basics and 24 stop-motion poses. Each has cast v2 PNG and GIF files and a v2 JSON with timings, timed-press window, impact frame and effect anchor. Utility effects were redrawn at the shared pixel size as effect v2 files. Attack and defence effects are unchanged from v1. v1 files are untouched.
+- Standard: 160x160 frames (80x80 native at 2x), facing right, feet at y=148, body centre x=72, standing height 124 px, 48 colours or fewer, hard alpha.
+- Files: Concept Art/Combat/Moves/<Attacks|Defence|Utility|Basics>/<Move>/ (local, not in this repo). No atlas, game or data files touched.
+- Next: Jayk to review. Combat designers can read the v2 JSONs for timing data.
+
