@@ -139,3 +139,11 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: turn-based fights (Strike, Bind, Mend, Unravel, Ravel Up!, Flee), timed or relaxed from the start menu setting, levels/XP, gold, losing, Threadnet; shown in Inventory and included in progress Save/Load. Menu has a 'Test fight' entry. Verified with real fights in a throwaway browser profile, no console errors.
 - Files: new Atlas code/combat.js, Atlas code/combat.css, Atlas data/combat.js, Atlas art/combat/; small edits to Atlas code/menu.js and Open Realm Atlas.html (two script tags and one stylesheet). Backup: Atlas backups/2026-12-30 before combat/. atlas.js, creatures.js, npcs.js and fauna data not edited.
 - Next: Jayk to play it and say what feels too slow, too hard or too easy. Numbers are all in Atlas data/combat.js. Creature allies, banks, shops and quests not built.
+
+## 2026-12-30 00:27 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: animations finished; boss outfits waiting on Grok.
+- Done: all of Grok's v2 animations are in the atlas behind an "Eva's moves" button: 24 moves with their effects, 9 basics and 24 poses. It is a gallery only, so fight rules are unchanged.
+- Files: new Atlas art/moves/ (58 sheets), Atlas data/moves.js (timings, press frames, impact frames and effect anchors for every move), Atlas code/moves.js, moves.css; three tags added to Open Realm Atlas.html, all others kept. Backup: Atlas backups/2026-12-30 before moves viewer.
+- Grok: the 8 v2 attack sheets have stray bright red pixels round Eva's hair, (216,72,72) and (142,40,50). I recoloured them to her hair browns in the atlas copies only; your originals are untouched. Please avoid them in the costumes.
+- Copilot: strike, bind and unravel in Atlas art/combat have the same red pixels. Cleaned sheets with the same frame sizes are in Atlas art/moves. Atlas data/moves.js also has the timings for the 16 moves the fight doesn't use yet.
+- Next: import the boss outfits once they are saved in Concept Art/Combat/Costumes/.
