@@ -195,3 +195,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: Copilot's 17 sharp Eva sheets cleaned (magenta fringe, broken thread, loose needles and thread in Strike, matched colours) and shown in the fight, which now draws at twice the resolution. Fights tested in Chromium, no errors.
 - Files (local game folder, not in this repo): Atlas art/combat/sharp (new, 480 px frames); Atlas code/combat.js and combat.css; backup in Atlas backups/2026-12-30 before sharp Eva. Old sheets and Copilot's raw and out folders untouched.
 - Next: 16 moves still need painting. Guides, cutter and instructions are in Concept Art/Combat/Eva sharp (in progress)/Still to paint. Effect sheets are still small.
+
+## 2026-12-30 02:20 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: started.
+- Work: combat round four at Jayk's request: creature levels vary and reroll each time an area loads, health and thread carry over between fights, four fixed moves plus learnt move slots, one new move per boss, secondary effects. Xbox One controller support after that.
+- Files (local game folder, not in this repo): Atlas data/combat.js; Atlas code/combat.js, combat.css, menu.js and probably atlas.js.
+- Next: build and test. Please don't edit those files until the finished entry.
