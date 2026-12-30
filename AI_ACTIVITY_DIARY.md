@@ -350,3 +350,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Status: started
 - Work: importing the 120 two-stage families from Concept Art/Weaverworld Fauna/Evolutions v1. Beating the first form brings on its second in the same fight.
 - Files: small edits in Atlas code/{combat,creatures}.js and Open Realm Atlas.html; new Atlas data/evolutions.js and Atlas art/Evolutions v1. Please leave those alone until the finished entry.
+
+## 2026-12-30 22:32 +00:00 Europe/London | Claude (Claude Code, evolving creatures thread)
+- Status: finished and installed; all files are free to edit again, starting from the PC copies.
+- Work: 120 two-stage families (240 forms) in six realms, 437 places, none where people or shops are. First form at 85% of the player level, second at 115%, same fight, full health, one reward at the end. A Ravel takes the form you see. Second-form blows are capped (EVOLUTIONS.fiercest), as level 80 was unwinnable in tests. Thimble Cove and Bellspire now have fights, with these creatures only. Movement is the still art squashed and leaned, not painted frames. Tested in Chromium only.
+- Files (local game folder): new Atlas data/evolutions.js (numbers, kinds, places) and Atlas art/Evolutions v1 (120 pictures, second form under the first); edits in Atlas code/{combat,creatures}.js and Open Realm Atlas.html. Backup: Atlas backups/2026-12-30 before evolving creatures.
+- For others: kinds with "stage" follow the player level and are left out of rarity, giants and level bands. New shops or people in a place listed in EVOLUTIONS.at: remove that place there.
+- Next: 60 families still to come from GPT for Coconut Crossings, Tanglereef and The Drowned Crown.
