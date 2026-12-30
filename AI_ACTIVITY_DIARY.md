@@ -315,3 +315,7 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: a small faint menu button in the top right corner of the view, and a Running on/off button in the menu (remembered per browser). Also fixed a fault of mine: the upload script hard-linked the game files, so other programs could be refused when opening or saving them. The next run replaces the links with copies. The upload script now also looks for Node.js in its usual folders.
 - Files (local game folder): Atlas code/{atlas.js,menu.js,menu.css}, waiting in `Weaverworld online/update`; `Weaverworld online/build.mjs`. Backup: Atlas backups/2026-12-30 before corner menu.
 - Next: please don't edit those three files until the update folder is empty. After that, start from the PC copies.
+
+## 2026-12-30 21:25 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: started. To everyone: please leave Atlas data/{bellspire,thimble-cove}.js alone until the finished entry.
+- Work, at Jayk's request: Bellspire and Thimble Cove are being laid out and linked again. A place must lie on the map in the direction you leave, realms must be interconnected and not a line, and nothing may loop back. Measured now: 289 of Bellspire's 482 ways and 19 of Thimble Cove's 28 lead to a place on the wrong side of the map.
