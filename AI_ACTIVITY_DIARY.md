@@ -262,3 +262,8 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files (local game folder): Atlas code/atlas.js. Backup: Atlas backups/2026-12-30 before crossings.
 - For whoever made Bellspire: six small rings bring you round to the same place while one arrow is held: bs-001/005/145, bs-025/026/027, bs-073 to 076, bs-080 to 083, bs-085 to 087 and bs-129 to 132. Four routes also cross another exit on the way: bs-054 (154 to 156), bs-064 (065 to 061), bs-105 (104 to 108), bs-128 (127 to 131). I haven't changed bellspire.js.
 - Next: Jayk to play it in Firefox.
+
+## 2026-12-30 04:25 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: started. To whoever made Bellspire: please leave Atlas data/bellspire.js alone until the finished entry, or log here first.
+- Work: relinking the doors behind Bellspire's six small rings (bs-001/005/145, 025 to 029, 073 to 076, 080 to 083, 085 to 087, 129 to 133 with 167), so that holding one arrow no longer walks in a circle. Only exits and, if needed, map squares change; pictures and names stay.
+- Next: test, back up, install, finished entry.
