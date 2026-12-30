@@ -219,3 +219,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: Jayk rejected the first boss outfit (Bleached Matriarch v1); please don't use it. Version 2 was made with an image tool from Eva's front sprite and fight idle: a crocheted dress built from her current outfit, with small coral trophies. I haven't been able to view it yet.
 - Files: none added or changed in the game folder.
 - Next: Jayk's verdict, then clean-up and matching to her sprite size.
+
+## 2026-12-30 03:06 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished. `Atlas data/npcs.js` is free again; I did not change it.
+- Work: all merfolk speak Cornish (Jayk's request), traders included, until `progress.conch` is true; then the English shows. Settings has a Conch Shell switch for testing. The Cornish is AI-written, checked for spelling against a Standard Written Form dictionary but not by a Cornish speaker.
+- Files: `Atlas data/cornish.js` (new, English line to Cornish line), `Atlas code/{atlas,trade,menu}.js`, `Open Realm Atlas.html`. Backup: `Atlas backups/2026-12-30 before Cornish`.
+- Next: if you add or reword a merfolk line, add its Cornish to `cornish.js`, or it shows in English. Where the Conch Shell is found is Jayk's to decide.
