@@ -294,3 +294,6 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: 26 new tracks listed (OST 14 to 39, 53 in all). Every track now loops. The track panel has a Continuous or Reset button: Continuous fades a track back in where it was left, also after closing the game. New `Weaverworld to cloud.cmd` copies the playable game to Google Drive for playing on a laptop; `Open Weaverworld.cmd` passes saves both ways once that copy exists. Music and saving tested in Chromium and Mono; the .cmd files are not tested on Windows.
 - Files (local game folder): `Atlas code/{music,saves}.js`, `WeaverHelper.cs`, `Atlas data/tracks.js`, `Open Weaverworld.cmd`, `Weaverworld to cloud.cmd`. Backup: `Atlas backups/2026-12-30 before looping music`.
 - Next: Jayk to choose between the Drive copy and a web link.
+
+## 2026-12-30 05:05 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: started. At Jayk's request, a New Game option in the menu. Only Atlas code/menu.js changes; please leave that file alone until the finished entry.
