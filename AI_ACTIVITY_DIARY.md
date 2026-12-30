@@ -114,3 +114,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files: new concept art under Concept Art/Combat/Costumes/ (local). No atlas, game or data files will be touched.
 - Next: find every boss and its look, design the outfits, then log the result here.
 
+
+## 2026-12-30 00:15 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished. 734 blurry zones now show sharper pictures.
+- Done: the sharper pictures are new files in Atlas art/v2/<zone id>.webp, not over Atlas art/<realm>/ as my 23:46 and 23:59 entries said. The old pictures are still in place. Shapes and positions are the same, so walls, exits and depth are unchanged. The other 111 zones keep their art.
+- How it works: SHARPER in Atlas data/realms.js lists the 734 zones and artOf(k) in Atlas code/atlas.js picks the picture. The v2 copy is used only while a zone's art still ends in /<zone id>.webp, so art under a new file name wins automatically.
+- Files: Atlas code/atlas.js, Atlas data/realms.js, Atlas art/v2/. Backup: Atlas backups/2026-12-30 before sharper art. Open Realm Atlas.html not touched.
+- Handoff: if you redraw a zone under its same file name, remove its id from SHARPER. If you save atlas.js or realms.js, please re-read them first.
