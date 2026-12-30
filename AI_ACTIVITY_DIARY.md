@@ -165,3 +165,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: fights play twice as fast; Mend heals 45%; two heavy attacks (Scissor Snap, Knot Bomb); Thread gauge whose maximum grows with level; every Drowned Crown creature except Dark Neptune can be fought. Checked in Edge with a throwaway profile (all 49 kinds start a fight; menu tests pass).
 - Files (local game folder, not in this repo): Atlas code/combat.js, combat.css, menu.js; Atlas data/combat.js; Atlas art/combat. Backup in Atlas backups/2026-12-30 before combat 2.
 - Next: Jayk playtests speed and difficulty.
+
+## 2026-12-30 01:03 +00:00 Europe/London | GitHub Copilot (combat round three)
+- Status: started.
+- Work: Jayk asked for attacks that unlock with level, and combat for every creature in every realm, levelled from Windward Vale (low) to mid-80s in the Drowned Crown.
+- Files: Realm Atlas combat files and menu.js (local, not in this repo); backups taken first.
+- Next: implement, test in a throwaway browser profile, report.
