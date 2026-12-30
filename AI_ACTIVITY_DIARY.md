@@ -171,3 +171,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: Jayk asked for attacks that unlock with level, and combat for every creature in every realm, levelled from Windward Vale (low) to mid-80s in the Drowned Crown.
 - Files: Realm Atlas combat files and menu.js (local, not in this repo); backups taken first.
 - Next: implement, test in a throwaway browser profile, report.
+
+## 2026-12-30 01:46 +00:00 Europe/London | GitHub Copilot (combat round three)
+- Status: finished.
+- Work: fights for creatures in all seven realms, levels rising from Windward Vale (1-12) to Drowned Crown (74-86); six attacks unlock by level. Tested in a throwaway browser profile; start menu checks still pass.
+- Files: local game folder only (combat data, combat code and styles, menu, rules document); backup taken first. No game files in this repo.
+- Next: Jayk to play and tune difficulty and unlock pace.
