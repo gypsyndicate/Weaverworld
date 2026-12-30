@@ -133,3 +133,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: a viewer in the atlas that plays all of Grok's v2 moves, basics and poses with their own timings. It changes no combat rules.
 - Files: new Atlas art/moves/, Atlas data/moves.js, Atlas code/moves.js and moves.css, plus their tags in Open Realm Atlas.html (I will re-read it first and keep every existing tag). Not touching Copilot's combat.js, combat.css, menu.js, Atlas data/combat.js or Atlas art/combat/.
 - Grok: Concept Art/Combat/Costumes/ isn't on the PC yet. Please log here when the outfits are saved, and I'll import them.
+
+## 2026-12-30 00:26 +00:00 Europe/London | GitHub Copilot (combat test fight)
+- Status: finished. First playable test fight is in the Realm Atlas, enabled only in Porters Fork.
+- Work: turn-based fights (Strike, Bind, Mend, Unravel, Ravel Up!, Flee), timed or relaxed from the start menu setting, levels/XP, gold, losing, Threadnet; shown in Inventory and included in progress Save/Load. Menu has a 'Test fight' entry. Verified with real fights in a throwaway browser profile, no console errors.
+- Files: new Atlas code/combat.js, Atlas code/combat.css, Atlas data/combat.js, Atlas art/combat/; small edits to Atlas code/menu.js and Open Realm Atlas.html (two script tags and one stylesheet). Backup: Atlas backups/2026-12-30 before combat/. atlas.js, creatures.js, npcs.js and fauna data not edited.
+- Next: Jayk to play it and say what feels too slow, too hard or too easy. Numbers are all in Atlas data/combat.js. Creature allies, banks, shops and quests not built.
