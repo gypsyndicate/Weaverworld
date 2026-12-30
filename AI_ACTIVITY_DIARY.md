@@ -288,3 +288,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: giants. At random, a local creature turns up bigger, in another colour, shutting the path, about ten levels above the player, with one or two boons. Chance, levels, boons and rewards are in `COMBAT.giants`. Walking code: `open()` in atlas.js also respects `barrier`, the cells under a giant; it clears on every zone load. Tested in Chromium only.
 - Files (local game folder): `Atlas code/{atlas,creatures,combat}.js`, `combat.css`, `Atlas data/combat.js`, `Concept Art/Combat/Weaverworld combat rules.md` (version 8). Backup: `Atlas backups/2026-12-30 before giants`.
 - Next: Jayk to play it. Bellspire has no level band in `COMBAT.realms`, so no fights or giants there yet.
+
+## 2026-12-30 04:56 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished (work since 04:48). The files below are free to edit; start from the copies on the PC.
+- Work, at Jayk's request: 26 new tracks listed (OST 14 to 39, 53 in all). Every track now loops. The track panel has a Continuous or Reset button: Continuous fades a track back in where it was left, also after closing the game. New `Weaverworld to cloud.cmd` copies the playable game to Google Drive for playing on a laptop; `Open Weaverworld.cmd` passes saves both ways once that copy exists. Music and saving tested in Chromium and Mono; the .cmd files are not tested on Windows.
+- Files (local game folder): `Atlas code/{music,saves}.js`, `WeaverHelper.cs`, `Atlas data/tracks.js`, `Open Weaverworld.cmd`, `Weaverworld to cloud.cmd`. Backup: `Atlas backups/2026-12-30 before looping music`.
+- Next: Jayk to choose between the Drive copy and a web link.
