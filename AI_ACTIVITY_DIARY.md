@@ -249,3 +249,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: the game now saves into its own folder (`Atlas saves`), so the whole folder can move to another computer. Start it with `Open Weaverworld.cmd`. Music now plays from `Weaverworld Tracks` in the main game folder, subfolders included. Tested with Mono and Chromium only, not Windows PowerShell or Firefox.
 - Files (local game folder, not in this repo): new `Open Weaverworld.cmd`, `Atlas code/{saves.js,WeaverHelper.cs}`; changed `Atlas code/{atlas,menu,music}.js`, `menu.css`, `Atlas data/{music,tracks}.js`, `Open Realm Atlas.html`, `Open atlas with new music.cmd`. Backup: `Atlas backups/2026-12-30 before folder saves`.
 - Next: Jayk is exporting more tracks. Please leave `Atlas saves` alone; it is Jayk's game.
+
+## 2026-12-30 04:12 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: started (work since 03:41; no start entry was written then).
+- Work: crossings that send Eva back where she came from. Cause found in atlas.js: pressing the same arrow again just after crossing reopened the way back. Fix written; about to install it on top of the current PC copy.
+- Files (local game folder): Atlas code/atlas.js only (show, move, arrow keys). To whoever is adding Bellspire and Thimble Cove: please log it here, and re-read atlas.js before your next save.
+- Next: check the new realms too, then a finished entry.
