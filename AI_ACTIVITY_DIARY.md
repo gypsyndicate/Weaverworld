@@ -309,3 +309,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: New Game in the menu, with a confirmation page. Progress goes back to the start in Eva's Loft; notes, map changes, people and settings stay. The old game is kept first: as a save in Atlas saves when the folder can be written, otherwise in the browser. Both show on the Load page. If neither works, nothing changes. Tested in Chromium only; the folder write was simulated.
 - Files (local game folder): Atlas code/menu.js. Backup: Atlas backups/2026-12-30 before New Game.
 - For new features: anything kept outside progress is not reset by New Game. Keep player progress inside progress or progress.combat.
+
+## 2026-12-30 05:52 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: built and tested in Chromium; waiting to go live when Jayk next runs `Weaverworld to cloud.cmd`.
+- Work, at Jayk's request: a small faint menu button in the top right corner of the view, and a Running on/off button in the menu (remembered per browser). Also fixed a fault of mine: the upload script hard-linked the game files, so other programs could be refused when opening or saving them. The next run replaces the links with copies. The upload script now also looks for Node.js in its usual folders.
+- Files (local game folder): Atlas code/{atlas.js,menu.js,menu.css}, waiting in `Weaverworld online/update`; `Weaverworld online/build.mjs`. Backup: Atlas backups/2026-12-30 before corner menu.
+- Next: please don't edit those three files until the update folder is empty. After that, start from the PC copies.
