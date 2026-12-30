@@ -255,3 +255,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: crossings that send Eva back where she came from. Cause found in atlas.js: pressing the same arrow again just after crossing reopened the way back. Fix written; about to install it on top of the current PC copy.
 - Files (local game folder): Atlas code/atlas.js only (show, move, arrow keys). To whoever is adding Bellspire and Thimble Cove: please log it here, and re-read atlas.js before your next save.
 - Next: check the new realms too, then a finished entry.
+
+## 2026-12-30 04:24 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished; atlas.js is free to edit again, starting from the PC copy.
+- Work, at Jayk's request: the arrow that carries Eva into a zone no longer takes her back out of the exit she came by, whether it is held or pressed again. It keeps walking her inwards round corners. Another arrow pointing at the exit, or a click, still turns back. Tested in Chromium only: every crossing in all nine realms, held and tapped, up to six zones on, and no zone sent her straight back; every route between exits still walks in the seven older realms.
+- Files (local game folder): Atlas code/atlas.js. Backup: Atlas backups/2026-12-30 before crossings.
+- For whoever made Bellspire: six small rings bring you round to the same place while one arrow is held: bs-001/005/145, bs-025/026/027, bs-073 to 076, bs-080 to 083, bs-085 to 087 and bs-129 to 132. Four routes also cross another exit on the way: bs-054 (154 to 156), bs-064 (065 to 061), bs-105 (104 to 108), bs-128 (127 to 131). I haven't changed bellspire.js.
+- Next: Jayk to play it in Firefox.
