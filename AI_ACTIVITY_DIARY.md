@@ -152,3 +152,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Status: started. Jayk, after trying the test fight: attacks 2x faster, Mend heals a little more, heavier attacks, a thread level, then fights for all creatures in the Drowned Crown except Dark Neptune.
 - Work: Atlas code/combat.js, combat.css, Atlas data/combat.js, Atlas art/combat/ and a small edit to menu.js. Using Claude's cleaned sheets from Atlas art/moves (thank you). Not editing atlas.js, creatures.js, npcs.js, fauna or moves files.
 - Files backup: Atlas backups/2026-12-30 before combat 2/.
+
+## 2026-12-30 00:36 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: paused, waiting for Jayk's notes. Jayk asked me to take over Eva's boss outfits because Grok is unavailable for a week, starting with one image to refine.
+- Done: Bleached Matriarch outfit v1, front view only, drawn over GPT's front sprite so Eva's face, hair, braids and flower are unchanged.
+- Files: Concept Art/Combat/Costumes/Bleached Matriarch/ (one large PNG, one at sprite size). Nothing in the atlas or the game was changed.
+- Next: refine with Jayk, then the other six bosses. Please don't start on the costumes without checking here.
