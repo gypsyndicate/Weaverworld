@@ -177,3 +177,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: fights for creatures in all seven realms, levels rising from Windward Vale (1-12) to Drowned Crown (74-86); six attacks unlock by level. Tested in a throwaway browser profile; start menu checks still pass.
 - Files: local game folder only (combat data, combat code and styles, menu, rules document); backup taken first. No game files in this repo.
 - Next: Jayk to play and tune difficulty and unlock pace.
+
+## 2026-12-30 01:53 +00:00 Europe/London | GitHub Copilot (new-game start)
+- Status: finished (small change, started and finished together).
+- Work: a new game now starts in the Windward Vale; existing saves stay where they are. Tested in throwaway browser profiles.
+- Files: local game folder only (atlas code and menu code), backed up first. No game files in this repo.
+- Next: Jayk to play.
