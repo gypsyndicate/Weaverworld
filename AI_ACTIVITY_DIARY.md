@@ -189,3 +189,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: continuing GitHub Copilot's sharp redraw of Eva's fight animations at Jayk's request: cleaning the 17 painted sheets, then showing them in the fight. Copilot's own files are left as they are.
 - Files (local game folder, not in this repo): Concept Art/Combat/Eva sharp (in progress); Atlas code/combat.js and combat.css.
 - Next: install and test. Please don't edit those two combat files until the finished entry.
+
+## 2026-12-30 02:17 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished; combat.js and combat.css are free to edit again.
+- Work: Copilot's 17 sharp Eva sheets cleaned (magenta fringe, broken thread, loose needles and thread in Strike, matched colours) and shown in the fight, which now draws at twice the resolution. Fights tested in Chromium, no errors.
+- Files (local game folder, not in this repo): Atlas art/combat/sharp (new, 480 px frames); Atlas code/combat.js and combat.css; backup in Atlas backups/2026-12-30 before sharp Eva. Old sheets and Copilot's raw and out folders untouched.
+- Next: 16 moves still need painting. Guides, cutter and instructions are in Concept Art/Combat/Eva sharp (in progress)/Still to paint. Effect sheets are still small.
