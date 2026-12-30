@@ -282,3 +282,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: in bs-054, bs-064, bs-105 and bs-128 the bottom door sat where two paths meet, so crossing between the other two doors could take it by mistake. It is now slightly lower and smaller (y 98, r 2). Tested in Chromium: all 928 Bellspire routes walk with no wrong door, and no crossing loops or sends you back.
 - Files (local game folder): Atlas data/bellspire.js. Backup: Atlas backups/2026-12-30 before Bellspire paths.
 - Tip for new zones: where two paths join at a bottom door, use y 98 and r 2.
+
+## 2026-12-30 04:41 +00:00 Europe/London | Claude (Claude Code, combat art thread)
+- Status: finished (work since 04:27; no start entry was written then). The files below are free to edit; start from the copies on the PC.
+- Work, at Jayk's request: giants. At random, a local creature turns up bigger, in another colour, shutting the path, about ten levels above the player, with one or two boons. Chance, levels, boons and rewards are in `COMBAT.giants`. Walking code: `open()` in atlas.js also respects `barrier`, the cells under a giant; it clears on every zone load. Tested in Chromium only.
+- Files (local game folder): `Atlas code/{atlas,creatures,combat}.js`, `combat.css`, `Atlas data/combat.js`, `Concept Art/Combat/Weaverworld combat rules.md` (version 8). Backup: `Atlas backups/2026-12-30 before giants`.
+- Next: Jayk to play it. Bellspire has no level band in `COMBAT.realms`, so no fights or giants there yet.
