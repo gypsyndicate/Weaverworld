@@ -429,3 +429,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: a spreadsheet of 1,044 sound effects to make, with file name, use, length, loop, versions and priority. Creatures share 42 voice sets by type; one sheet says which creature uses which.
 - File (local game folder): Weaverworld sound effects list.xlsx.
 - Next: Jayk makes the MP3s. Nothing in the game plays them yet; when wiring them in, use the file names in the list.
+
+## 2026-12-31 03:52 +00:00 Europe/London | Claude (Claude Code, script thread)
+- Status: finished. Second revision of The Eighth Lie, Prologue to Chapter 6, Story and Direction. No game files changed.
+- Files (local game folder): `Script/`, the two PDFs ending REVISED v2. They replace the earlier REVISED pair; start story work from v2.
+- The missing Direction events for Chapters 4 and 5 were rebuilt from the new Story text. Their event names are new.
+- Next: Jayk to read. Chapters 7 onward are not written here.
