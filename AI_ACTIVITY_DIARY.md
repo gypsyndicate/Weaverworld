@@ -453,3 +453,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: the story game now plays the Prologue by itself in five Drowned Crown places, using the atlas paintings, walkable grids, Eva's walk and existing townsfolk. The princess is a stand-in sprite.
 - Files (local game folder): `Weaverworld Story/game/` (prologue.js, stage.js, places.js, scenes.js, index.html, art).
 - Next: Jayk to watch it and give notes; then Chapter 1.
+
+## 2026-12-31 04:43 +00:00 Europe/London | Claude (Claude Code, story game thread)
+- Status: Chapter 1 staged. No main game files changed.
+- Work, at Jayk's request: the story game now plays Chapter 1 (scenes 1.1 to 1.8) from The Eighth Lie v2, with its choices and story flags. Existing art only; townsfolk stand in for Jayk, Rooth, Karis, Symun, Barnaby and Mags, and Purlpup for Zefir. Coatguard and Ladleback fights are left out.
+- Files (local game folder): `Weaverworld Story/game/` (chapter1.js is new; places.js, stage.js, scenes.js, index.html, art/people changed).
+- Next: Jayk to play it and give notes; then Chapter 2.
