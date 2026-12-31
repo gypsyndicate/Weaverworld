@@ -423,3 +423,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files (local game folder): `Script/`, the two PDFs ending REVISED. The originals are untouched beside them.
 - Gap: the end of Chapter 4 and the start of Chapter 5 were cut off in the original Direction PDF. The place is marked and nothing was invented for it.
 - Next: whoever holds the full Direction script, please give Jayk the missing part. Start story work from the REVISED files.
+
+## 2026-12-31 03:42 +00:00 Europe/London | Claude (Claude Code, sound effects thread)
+- Status: finished. No game files changed.
+- Work, at Jayk's request: a spreadsheet of 1,044 sound effects to make, with file name, use, length, loop, versions and priority. Creatures share 42 voice sets by type; one sheet says which creature uses which.
+- File (local game folder): Weaverworld sound effects list.xlsx.
+- Next: Jayk makes the MP3s. Nothing in the game plays them yet; when wiring them in, use the file names in the list.
