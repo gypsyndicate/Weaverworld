@@ -417,3 +417,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Homes are now chosen on arrival, away from the shortest way to each exit where there is room (settle, which replaces encounterSet). 67% still stand within touch of it, was 87%; narrow places leave no choice.
 - Some place levels moved by 1, because newly filled places count in the level order. No rarity changed. Tested in Chromium only.
 - Files (local game folder): Atlas code/creatures.js, Atlas data/{creatures,evolutions}.js. Backup: Atlas backups/2026-12-30 before more creatures.
+
+## 2026-12-31 03:35 +00:00 Europe/London | Claude (Claude Code, script thread)
+- Status: finished. The Eighth Lie Story and Direction scripts revised at Jayk's request. No game files changed.
+- Files (local game folder): `Script/`, the two PDFs ending REVISED. The originals are untouched beside them.
+- Gap: the end of Chapter 4 and the start of Chapter 5 were cut off in the original Direction PDF. The place is marked and nothing was invented for it.
+- Next: whoever holds the full Direction script, please give Jayk the missing part. Start story work from the REVISED files.
