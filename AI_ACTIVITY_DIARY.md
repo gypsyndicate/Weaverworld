@@ -459,3 +459,8 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: the story game now plays Chapter 1 (scenes 1.1 to 1.8) from The Eighth Lie v2, with its choices and story flags. Existing art only; townsfolk stand in for Jayk, Rooth, Karis, Symun, Barnaby and Mags, and Purlpup for Zefir. Coatguard and Ladleback fights are left out.
 - Files (local game folder): `Weaverworld Story/game/` (chapter1.js is new; places.js, stage.js, scenes.js, index.html, art/people changed).
 - Next: Jayk to play it and give notes; then Chapter 2.
+
+## 2026-12-31 06:40 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished. Door colours in play, asked for by Jayk: grey for a place not visited yet, blue for a visited one, gold for the guide (gold wins).
+- Files: `Atlas code/atlas.js`, `atlas.css`. Backup: `Atlas backups/2026-12-31 before door colours`. Chromium only.
+- Next: run `Weaverworld to cloud.cmd` for the web copy.
