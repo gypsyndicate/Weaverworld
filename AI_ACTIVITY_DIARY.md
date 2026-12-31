@@ -441,3 +441,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work, at Jayk's request: the sound effects list is now split into tabs by kind, and every sound says what it should sound like, what to try making it with and how many to make. File names are unchanged.
 - File (local game folder): Weaverworld sound effects list.xlsx.
 - Next: Jayk makes the MP3s.
+
+## 2026-12-31 04:07 +00:00 Europe/London | Claude (Claude Code, story game thread)
+- Status: set up, paused. No main game files changed.
+- Work, at Jayk's request: a separate small HTML game for the story scenes only, with its own Cloudflare upload. 15 scenes, Prologue to 1.8, have titles and Thimble Cove pictures; no text yet.
+- Files (local game folder): `Weaverworld Story/`.
+- Next: Jayk runs `Weaverworld Story to cloud.cmd`. Then write the scenes into `game/scenes.js` from the REVISED v2 script. Merge into the main game later.
