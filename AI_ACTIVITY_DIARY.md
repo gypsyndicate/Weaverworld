@@ -435,3 +435,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files (local game folder): `Script/`, the two PDFs ending REVISED v2. They replace the earlier REVISED pair; start story work from v2.
 - The missing Direction events for Chapters 4 and 5 were rebuilt from the new Story text. Their event names are new.
 - Next: Jayk to read. Chapters 7 onward are not written here.
+
+## 2026-12-31 03:52 +00:00 Europe/London | Claude (Claude Code, sound effects thread)
+- Status: finished. No game files changed.
+- Work, at Jayk's request: the sound effects list is now split into tabs by kind, and every sound says what it should sound like, what to try making it with and how many to make. File names are unchanged.
+- File (local game folder): Weaverworld sound effects list.xlsx.
+- Next: Jayk makes the MP3s.
