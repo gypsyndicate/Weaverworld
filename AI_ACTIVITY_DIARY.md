@@ -548,3 +548,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Bosses: minibosses keep two forms, the ten bosses have three, with an unravel and re-knit change, a loose seam in each form, changing surroundings, a stoppable great blow and three optional feats. Menu > Bosses fights beaten ones again from memory. Combat rules version 15.
 - Files: new `Atlas data/transformations.js`, `Atlas code/forms.js`; changed `Atlas code/{atlas,combat,menu,npcs,quests,saves}.js`, `combat.css`, `menu.css`, `WeaverHelper.cs`, `Open Realm Atlas.html`. Backup: `Atlas backups/2027-01-01 before boss forms and autosave`. Tested in Chromium only; the helper change was not run on Windows.
 - Next: these files are free again. Third forms use drawn shapes behind the second form's art; painted ones could replace them. Run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2027-01-01 18:52 +00:00 Europe/London | Claude (Claude Code, quests thread)
+- Status: finished and installed. The Eighth Lie (Prologue to Chapter 12 and New Game+, 147 scenes) now plays inside the main game.
+- How: scenes start when you walk into their place; the gold doors, map, journal and Menu > Story lead to the next one. Ten boss scenes lead into the real fights; if lost, the scene waits until the boss is beaten. Jayk walks with Eva between scenes 1.3 and 12.2. New Game+ is played as the Princess. Saved in `progress.story` and `progress.flags`. Places behind item locks open when the story needs them.
+- Files: new `Atlas data/story.js` (all scenes: edit here from now on), `Atlas code/story.js`, `Atlas code/story.css`, `Atlas art/story/` (20 pictures); changed `Atlas code/{atlas,combat,menu,pad,quests}.js`, `Open Realm Atlas.html`. Backup: `Atlas backups/2027-01-01 before story merge`. The separate `Weaverworld Story` folder is unchanged and not linked to the main game's copy.
+- Tested in Chromium only. Cornish lines are still unchecked by a speaker.
+- Next: these files are free again. Run `Weaverworld to cloud.cmd` for the web copy.
