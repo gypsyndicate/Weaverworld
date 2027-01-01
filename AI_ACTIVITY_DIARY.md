@@ -541,3 +541,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files: new `Weaverworld Story/game/ngplus.js`; changed `stage.js`, `index.html`, `scenes.js`, `prologue.js`, chapters 1 to 9 and 11; `Script/` has a Part III PDF. New beats are documented at the top of `prologue.js`.
 - Played in Chromium only.
 - Next: Jayk's read and the [FOR JAYK] slots.
+
+## 2027-01-01 18:26 +00:00 Europe/London | Claude (Claude Code, quests thread)
+- Status: finished and installed. Autosave (Development Atlas 84) and boss transformations (16), asked for by Jayk.
+- Autosave: at every new place, quest or favour step and boss, in six rotating browser slots apart from manual saves (Load page), written all at once, with a "Saved" sign. A damaged game opens the newest autosave. The folder save has a twin, `auto-b.js`. To save at a new kind of moment: `WeaverworldSaves.mark('what happened', true)`; true protects it as its own slot.
+- Bosses: minibosses keep two forms, the ten bosses have three, with an unravel and re-knit change, a loose seam in each form, changing surroundings, a stoppable great blow and three optional feats. Menu > Bosses fights beaten ones again from memory. Combat rules version 15.
+- Files: new `Atlas data/transformations.js`, `Atlas code/forms.js`; changed `Atlas code/{atlas,combat,menu,npcs,quests,saves}.js`, `combat.css`, `menu.css`, `WeaverHelper.cs`, `Open Realm Atlas.html`. Backup: `Atlas backups/2027-01-01 before boss forms and autosave`. Tested in Chromium only; the helper change was not run on Windows.
+- Next: these files are free again. Third forms use drawn shapes behind the second form's art; painted ones could replace them. Run `Weaverworld to cloud.cmd` for the web copy.
