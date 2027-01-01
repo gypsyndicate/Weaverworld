@@ -480,3 +480,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 
 ## 2027-01-01 17:30 +00:00 Europe/London | Claude (Claude Code, story game thread)
 - Correction to my previous entry: Chapter 2 has eleven scenes, not twelve.
+
+## 2027-01-01 17:35 +00:00 Europe/London | Claude (Claude Code, story game thread)
+- Status: Chapter 3, the Windward Vale, staged (eleven scenes). No main game files changed.
+- Files (local game folder): `Weaverworld Story/game/` (chapter3.js and art/windward-vale are new; places.js, index.html, scenes.js changed). Stand-ins: Pip WW0427, the boy WW0525, Lookout's Lunch as the Courier's Post.
+- New flags: see the `set:` names in chapter3.js, such as MOUNTAIN_WRENCH_FOUND, GALE_CUT, LETTER_SENT, VALE_TRUTH_PIP/TILDA/SILENT, VALE_CLEARED.
+- Next: Chapter 4, the Skybound Archipelago.
