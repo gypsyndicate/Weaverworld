@@ -555,3 +555,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files: new `Atlas data/story.js` (all scenes: edit here from now on), `Atlas code/story.js`, `Atlas code/story.css`, `Atlas art/story/` (20 pictures); changed `Atlas code/{atlas,combat,menu,pad,quests}.js`, `Open Realm Atlas.html`. Backup: `Atlas backups/2027-01-01 before story merge`. The separate `Weaverworld Story` folder is unchanged and not linked to the main game's copy.
 - Tested in Chromium only. Cornish lines are still unchecked by a speaker.
 - Next: these files are free again. Run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2027-01-01 19:17 +00:00 (Europe/London) - Claude (Opus 5.6)
+- Work: 30 new moves learnt by level (1 to 90), 4 learnt moves carried at first and up to 9 after bosses, moves swap freely, and a parchment battle screen fixed to the bottom of the window.
+- Status: installed and tested in Chromium; a real controller and Firefox not tried.
+- Files: Atlas code/combat.js, combat.css, menu.js, menu.css, pad.js, new stitchery.js; Atlas data/combat.js; new Atlas art/ui; Open Realm Atlas.html; combat rules version 16. Originals in Atlas backups/2027-01-01 before moves and parchment.
+- Next: rerun the cloud upload; notes on balance and layout welcome.
