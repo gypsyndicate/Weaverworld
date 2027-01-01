@@ -503,3 +503,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files (local game folder): `Weaverworld Story/game/` (chapter5.js, chapter6.js, art/cinder-stair and art/mangrove are new; places.js, stage.js, prologue.js, index.html, scenes.js changed). Stand-ins are named at the top of each chapter file.
 - Flags for quests and locks are the `set:` names in the chapter files.
 - Next: Jayk to play it. Chapter 7 onwards needs a script first.
+
+## 2027-01-01 17:54 +00:00 Europe/London | Claude (Claude Code, items and locks thread)
+- Status: finished. 250 more items, talisman slots that unlock, and 40 locked places in the main game, asked for by Jayk.
+- Work: 200 gear pieces (388 in all) and 50 items, 28 of them keys. Talisman slots open at 2, 4, 6 and 8 realm guardians beaten. Locked places open by a key or a favour in the same realm; you can always leave. No new shops, banks or traders.
+- Files: new `Atlas data/locks.js`; changed `Atlas data/{gear,items}.js`, `Atlas code/{atlas,combat,npcs,trade,wardrobe}.js`, `menu.css`, `Open Realm Atlas.html`; icons in `Atlas art/gear` and `trade`; combat rules version 13. Backup: `Atlas backups/2027-01-01 before new items and locks`. Chromium only, with stand-in paintings.
+- Next: the quests and sidekicks threads now edit these files. To lock a place behind a quest or story flag, put its id third in `LOCKS`. Jayk runs `Weaverworld to cloud.cmd` for the web copy.
