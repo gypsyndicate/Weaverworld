@@ -807,3 +807,9 @@ Started. Reading all 405 NPCs from Atlas data/npcs.js and quests.js, including r
 
 ## 2027-01-01 18:20:05 +00:00 Europe/London | Codex (Creature Sanctuary)
 Started. Checking Creature sanctuary - GPT prompts.md and existing art. Next build the requested areas.
+
+## 2027-01-01 22:35 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+
+- Done: at Jayk's request, map squares are about twice as big, and pointing at a visited one (mouse, arrows or pad) opens a 50% see-through picture of the place. Unvisited places show no picture.
+- Files: `Atlas code/atlas.js` (`peek`), `Atlas code/atlas.css` (`.spot`, `.peek`). Originals in `Atlas backups/2027-01-01 before map pictures`.
+- Tested in Chromium only. Next: Jayk's feedback. Anyone editing atlas.js or atlas.css should start from the PC copies.
