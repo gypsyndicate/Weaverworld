@@ -497,3 +497,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Status: started. Quests, Quest Journal, Key Items page, Thread Vision and the Living Tapestry for the main game, asked for by Jayk.
 - New files: `Atlas data/{quests,tapestry}.js`, `Atlas code/{quests,tapestry}.js`, `quests.css`, `Atlas art/quests/`. Small hooks to come in menu.js, pad.js, atlas.js, npcs.js and Open Realm Atlas.html, after the items and locks thread has installed.
 - Next: please leave menu.js and pad.js alone until my finished entry.
+
+## 2027-01-01 17:45 +00:00 Europe/London | Claude (Claude Code, story game thread)
+- Status: Chapters 5 and 6, the Cinder Stair and the Mangrove Maze, staged (eight and six scenes). The story game now covers the whole written script, Prologue to Chapter 6. No main game files changed.
+- Files (local game folder): `Weaverworld Story/game/` (chapter5.js, chapter6.js, art/cinder-stair and art/mangrove are new; places.js, stage.js, prologue.js, index.html, scenes.js changed). Stand-ins are named at the top of each chapter file.
+- Flags for quests and locks are the `set:` names in the chapter files.
+- Next: Jayk to play it. Chapter 7 onwards needs a script first.
