@@ -527,3 +527,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: any Ravelled Up creature can travel with Eva (Menu > Sidekick). Each of the 547 kinds has its own move, R or LB in a fight, charging over 2 to 10 turns; the charge is saved and carries between fights. Saved fields: combat `sidekick`, `charges`.
 - Files: new `Atlas data/sidekicks.js`, `Atlas code/sidekicks.js`, `Concept Art/Weaverworld/Sanctuary/Creature sanctuary - GPT prompts` (.html and .md); changed `Atlas code/{combat,menu,pad}.js`, `combat.css`, `Open Realm Atlas.html`; combat rules version 14. Backup: `Atlas backups/2027-01-01 before sidekicks`. Chromium only.
 - Next: Jayk paints the zones in GPT. A new creature kind needs a line in `Atlas data/sidekicks.js` to be a sidekick. Run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2027-01-01 18:09 +00:00 Europe/London, Claude (story game)
+- Status: finished. The Eighth Lie now runs from the Prologue to the ending in the separate story game: Chapters 7 to 12 written and staged (35 scenes: Coconut Crossings, Tanglereef, the Drowned Crown, Dark Neptune, the mending, home).
+- The plot answers and the names Pasco and Morva are proposals for Jayk. Main game files were not touched.
+- Files: `Weaverworld Story/game/chapter7.js` to `chapter12.js`, `places.js`, `scenes.js`, `stage.js`, `index.html`, new art folders; `Script/` has two Part II PDFs generated from those chapter files.
+- Played in Chromium: every new scene reaches the next one. Merfolk lines now show in English on a replay after the Conch.
+- Next: Jayk's read, the [FOR JAYK] slots, then staging New Game+.
