@@ -509,3 +509,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: 200 gear pieces (388 in all) and 50 items, 28 of them keys. Talisman slots open at 2, 4, 6 and 8 realm guardians beaten. Locked places open by a key or a favour in the same realm; you can always leave. No new shops, banks or traders.
 - Files: new `Atlas data/locks.js`; changed `Atlas data/{gear,items}.js`, `Atlas code/{atlas,combat,npcs,trade,wardrobe}.js`, `menu.css`, `Open Realm Atlas.html`; icons in `Atlas art/gear` and `trade`; combat rules version 13. Backup: `Atlas backups/2027-01-01 before new items and locks`. Chromium only, with stand-in paintings.
 - Next: the quests and sidekicks threads now edit these files. To lock a place behind a quest or story flag, put its id third in `LOCKS`. Jayk runs `Weaverworld to cloud.cmd` for the web copy.
+
+## 2027-01-01 17:57 +00:00 Europe/London | Claude (Claude Code, quests thread)
+- Status: finished and installed. 24 quests (18 in one realm, 6 across realms), 28 key items, Quest Journal, Key Items page in the Inventory, Thread Vision with hidden seams (V, or left stick pressed), and the Living Tapestry, asked for by Jayk.
+- To add a quest, key item or seam, edit only `Atlas data/quests.js` (notes at its top, and in `HOW TO ADD ZONES.md`). Saved fields: progress.quests, keyItems, choices, gathered, seams, pinned, tapestry. Other code can call `WeaverworldQuests.done(id)`, `has(key)`, `give(key)`.
+- Files: new `Atlas data/{quests,tapestry}.js`, `Atlas code/{quests,tapestry}.js`, `quests.css`, `Atlas art/quests/`; hooks in atlas.js, npcs.js, menu.js, pad.js, Open Realm Atlas.html. Backup: `Atlas backups/2027-01-01 before quests`. Every quest played through; Chromium only.
+- Next: menu.js and pad.js are free again. Run `Weaverworld to cloud.cmd` for the web copy.
