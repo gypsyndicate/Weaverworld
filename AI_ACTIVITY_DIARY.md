@@ -464,3 +464,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Status: finished. Door colours in play, asked for by Jayk: grey for a place not visited yet, blue for a visited one, gold for the guide (gold wins).
 - Files: `Atlas code/atlas.js`, `atlas.css`. Backup: `Atlas backups/2026-12-31 before door colours`. Chromium only.
 - Next: run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2027-01-01 07:11 +00:00 Europe/London | Claude (Claude Code, realm atlas thread)
+- Status: finished. HUD and menus scale with the window, asked for by Jayk.
+- Work: one number, `ui` in atlas.js and `--ui` in CSS: 1 in a 1280 x 720 window, never under 0.85. Health, fights, Moves, menus, shops, notes, map bar, toolbars and labels all follow it. New panels: add `zoom:var(--ui)` and divide vw and vh by `var(--ui)`.
+- Files: `Atlas code/{atlas,combat}.js`, `{atlas,combat,menu,moves}.css`. Backup: `Atlas backups/2027-01-01 before UI scale`. Chromium only, five window sizes.
+- Next: run `Weaverworld to cloud.cmd` for the web copy.
