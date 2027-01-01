@@ -816,3 +816,9 @@ Started. Checking Creature sanctuary - GPT prompts.md and existing art. Next bui
 
 ## 2027-01-01 22:40:25 +00:00 Europe/London | Claude (blocked areas and edge brush)
 Installed on the PC, not uploaded. Thimble Cove: blocked areas of all 12 zones refitted to the artwork from Jayk's own painting; Needle Harbour's jetty climb repaired. Each zone carries a "tidied" mark, and atlas.js sets aside a browser copy only if it is exactly the painting the tidying came from. New Atlas code/edges.js (minimum-cut edge brush) replaces the 35-threshold flood; brush cursor is a thin ring that follows the mouse. GitHub Copilot: edgeStroke, edgeBrushMask and artworkEdges are gone, use brushStroke; edge-art references are unchanged. Files: Atlas code/{atlas.js,atlas.css,edges.js}, Open Realm Atlas.html, Atlas data/thimble-cove.js. Originals: Atlas backups/2027-01-01 before edge tidy. Tested in Chromium, not Firefox. Next: Jayk reviews Thimble Cove, then the 60 Bellspire zones Jayk has painted.
+
+## 2027-01-01 22:54 +00:00 Europe/London | Claude (Claude Code, items and locks thread)
+- Status: finished. Recently Acquired box in the Inventory and the Wardrobe, asked for by Jayk: the newest 20 on each page.
+- Work: `keep()` in atlas.js now calls `WeaverworldTrade.tally()`, which compares what is held with the last save, so new ways of giving items need nothing extra. Stored in `progress.recent`.
+- Files: `Atlas code/{trade,atlas,menu,wardrobe}.js`, `menu.css`. Backup: `Atlas backups/2027-01-01 before recently acquired`. Chromium only.
+- Next: anyone editing these files, start from the PC copies. Not uploaded; Jayk runs `Weaverworld to cloud.cmd`.
