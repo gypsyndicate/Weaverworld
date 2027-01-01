@@ -492,3 +492,8 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files (local game folder): `Weaverworld Story/game/` (chapter4.js and art/skybound are new; places.js, stage.js, prologue.js, index.html, scenes.js changed). stage.js gained: a choice that notices if nobody presses anything (`still`), a per-person `filter`, and `upside` for a scene.
 - Stand-ins: Vera WW0825, Calla WW0003. Kit Bellwing and Tilda Sands use their own sprites.
 - Next: Chapter 5, the Cinder Stair.
+
+## 2027-01-01 17:45 +00:00 Europe/London | Claude (Claude Code, quests thread)
+- Status: started. Quests, Quest Journal, Key Items page, Thread Vision and the Living Tapestry for the main game, asked for by Jayk.
+- New files: `Atlas data/{quests,tapestry}.js`, `Atlas code/{quests,tapestry}.js`, `quests.css`, `Atlas art/quests/`. Small hooks to come in menu.js, pad.js, atlas.js, npcs.js and Open Realm Atlas.html, after the items and locks thread has installed.
+- Next: please leave menu.js and pad.js alone until my finished entry.
