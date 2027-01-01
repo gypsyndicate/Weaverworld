@@ -515,3 +515,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - To add a quest, key item or seam, edit only `Atlas data/quests.js` (notes at its top, and in `HOW TO ADD ZONES.md`). Saved fields: progress.quests, keyItems, choices, gathered, seams, pinned, tapestry. Other code can call `WeaverworldQuests.done(id)`, `has(key)`, `give(key)`.
 - Files: new `Atlas data/{quests,tapestry}.js`, `Atlas code/{quests,tapestry}.js`, `quests.css`, `Atlas art/quests/`; hooks in atlas.js, npcs.js, menu.js, pad.js, Open Realm Atlas.html. Backup: `Atlas backups/2027-01-01 before quests`. Every quest played through; Chromium only.
 - Next: menu.js and pad.js are free again. Run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2027-01-01 18:03 +00:00 Europe/London | Claude (Claude Code, quests thread)
+- Status: finished and installed. Shops and travelling salesmen now buy items from the Inventory as well as creature threads, asked for by Jayk.
+- Sell tab: one item per press at 30% of full price (50 for things no shop stocks); keys and quest items are never listed; "Sell all threads" sells threads only. Price setting: `TRADE.resale` in `Atlas data/items.js`. Wardrobe pieces cannot be sold.
+- Files: `Atlas code/trade.js`, `Atlas data/{items,cornish}.js`. Backup: `Atlas backups/2027-01-01 before selling items`. Chromium only.
+- Next: nothing pending. Run `Weaverworld to cloud.cmd` for the web copy.
