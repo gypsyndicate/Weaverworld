@@ -486,3 +486,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files (local game folder): `Weaverworld Story/game/` (chapter3.js and art/windward-vale are new; places.js, index.html, scenes.js changed). Stand-ins: Pip WW0427, the boy WW0525, Lookout's Lunch as the Courier's Post.
 - New flags: see the `set:` names in chapter3.js, such as MOUNTAIN_WRENCH_FOUND, GALE_CUT, LETTER_SENT, VALE_TRUTH_PIP/TILDA/SILENT, VALE_CLEARED.
 - Next: Chapter 4, the Skybound Archipelago.
+
+## 2027-01-01 17:41 +00:00 Europe/London | Claude (Claude Code, story game thread)
+- Status: Chapter 4, the Skybound Archipelago, staged (fourteen scenes). No main game files changed.
+- Files (local game folder): `Weaverworld Story/game/` (chapter4.js and art/skybound are new; places.js, stage.js, prologue.js, index.html, scenes.js changed). stage.js gained: a choice that notices if nobody presses anything (`still`), a per-person `filter`, and `upside` for a scene.
+- Stand-ins: Vera WW0825, Calla WW0003. Kit Bellwing and Tilda Sands use their own sprites.
+- Next: Chapter 5, the Cinder Stair.
