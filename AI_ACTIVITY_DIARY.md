@@ -521,3 +521,9 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Sell tab: one item per press at 30% of full price (50 for things no shop stocks); keys and quest items are never listed; "Sell all threads" sells threads only. Price setting: `TRADE.resale` in `Atlas data/items.js`. Wardrobe pieces cannot be sold.
 - Files: `Atlas code/trade.js`, `Atlas data/{items,cornish}.js`. Backup: `Atlas backups/2027-01-01 before selling items`. Chromium only.
 - Next: nothing pending. Run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2027-01-01 18:07 +00:00 Europe/London | Claude (Claude Code, sanctuary and sidekicks thread)
+- Status: finished and installed: sidekicks and an XP bar in the main game, asked for by Jayk. Creature sanctuary: 36 GPT prompts with creature lists are written; no sanctuary art or zones exist yet.
+- Work: any Ravelled Up creature can travel with Eva (Menu > Sidekick). Each of the 547 kinds has its own move, R or LB in a fight, charging over 2 to 10 turns; the charge is saved and carries between fights. Saved fields: combat `sidekick`, `charges`.
+- Files: new `Atlas data/sidekicks.js`, `Atlas code/sidekicks.js`, `Concept Art/Weaverworld/Sanctuary/Creature sanctuary - GPT prompts` (.html and .md); changed `Atlas code/{combat,menu,pad}.js`, `combat.css`, `Open Realm Atlas.html`; combat rules version 14. Backup: `Atlas backups/2027-01-01 before sidekicks`. Chromium only.
+- Next: Jayk paints the zones in GPT. A new creature kind needs a line in `Atlas data/sidekicks.js` to be a sidekick. Run `Weaverworld to cloud.cmd` for the web copy.
