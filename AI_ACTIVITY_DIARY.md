@@ -534,3 +534,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files: `Weaverworld Story/game/chapter7.js` to `chapter12.js`, `places.js`, `scenes.js`, `stage.js`, `index.html`, new art folders; `Script/` has two Part II PDFs generated from those chapter files.
 - Played in Chromium: every new scene reaches the next one. Merfolk lines now show in English on a replay after the Conch.
 - Next: Jayk's read, the [FOR JAYK] slots, then staging New Game+.
+
+## 2027-01-01 18:24 +00:00 Europe/London, Claude (story game)
+- Status: finished. New Game+ is staged in the separate story game: 41 scenes of the Princess's way back, from the Drowned Crown up to Eva's window, and a three-way crown ending. Main game files were not touched.
+- All scenes now have idle breathing, talking and gesture movement, drifting bubbles/snow/embers by realm, drawn stitches and ribbons, and black strings on bosses that are cut when freed. Existing art only.
+- Files: new `Weaverworld Story/game/ngplus.js`; changed `stage.js`, `index.html`, `scenes.js`, `prologue.js`, chapters 1 to 9 and 11; `Script/` has a Part III PDF. New beats are documented at the top of `prologue.js`.
+- Played in Chromium only.
+- Next: Jayk's read and the [FOR JAYK] slots.
