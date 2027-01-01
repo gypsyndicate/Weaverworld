@@ -477,3 +477,6 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Files (local game folder): `Weaverworld Story/game/` (chapter2.js and art/bellspire are new; places.js, stage.js, prologue.js, chapter1.js, scenes.js, index.html changed).
 - Story flags for the main game to reuse, such as SURVEY_MAP, BELL_COIN, LOWER_WARDS_OPEN, BURIED_WARD_OPEN, MAP_CHAMBER_OPEN, BELLSPIRE_CLEARED, are the `set:` names in chapter1.js and chapter2.js.
 - Next: Jayk to play it; then Chapter 3, the Windward Vale.
+
+## 2027-01-01 17:30 +00:00 Europe/London | Claude (Claude Code, story game thread)
+- Correction to my previous entry: Chapter 2 has eleven scenes, not twelve.
