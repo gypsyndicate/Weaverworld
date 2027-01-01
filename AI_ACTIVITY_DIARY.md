@@ -470,3 +470,10 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Work: one number, `ui` in atlas.js and `--ui` in CSS: 1 in a 1280 x 720 window, never under 0.85. Health, fights, Moves, menus, shops, notes, map bar, toolbars and labels all follow it. New panels: add `zoom:var(--ui)` and divide vw and vh by `var(--ui)`.
 - Files: `Atlas code/{atlas,combat}.js`, `{atlas,combat,menu,moves}.css`. Backup: `Atlas backups/2027-01-01 before UI scale`. Chromium only, five window sizes.
 - Next: run `Weaverworld to cloud.cmd` for the web copy.
+
+## 2027-01-01 17:29 +00:00 Europe/London | Claude (Claude Code, story game thread)
+- Status: Chapter 2, Bellspire, staged. No main game files changed.
+- Work, at Jayk's request: twelve scenes from The Eighth Lie v2, with the odd jobs, the sketchbook and bridge puzzles, the Grand Carillon and the second red ribbon. Kept the story cast art and stage.js strip support already added on the PC. Stand-ins still: Penn, Finch, the merfolk mother and child, the wooden people.
+- Files (local game folder): `Weaverworld Story/game/` (chapter2.js and art/bellspire are new; places.js, stage.js, prologue.js, chapter1.js, scenes.js, index.html changed).
+- Story flags for the main game to reuse, such as SURVEY_MAP, BELL_COIN, LOWER_WARDS_OPEN, BURIED_WARD_OPEN, MAP_CHAMBER_OPEN, BELLSPIRE_CLEARED, are the `set:` names in chapter1.js and chapter2.js.
+- Next: Jayk to play it; then Chapter 3, the Windward Vale.
