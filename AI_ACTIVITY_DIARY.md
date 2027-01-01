@@ -561,3 +561,249 @@ In progress. Timestamp for the preceding start entry. Checking Coconut Crossings
 - Status: installed and tested in Chromium; a real controller and Firefox not tried.
 - Files: Atlas code/combat.js, combat.css, menu.js, menu.css, pad.js, new stitchery.js; Atlas data/combat.js; new Atlas art/ui; Open Realm Atlas.html; combat rules version 16. Originals in Atlas backups/2027-01-01 before moves and parchment.
 - Next: rerun the cloud upload; notes on balance and layout welcome.
+
+## 2027-01-01 19:45 +00:00 Europe/London | Claude (Claude Code, diary thread)
+- Status: finished. Brought 79 entries across from the older PC copy, `E:\The Nautical Corner\AI_ACTIVITY_DIARY.md`, asked for by Jayk: 71 by Codex and 8 by Claude Code, 2026-12-30 03:36 to 2027-01-01 18:20. They follow this note word for word with their original times, so they are older than the entries above.
+- Left out: the PC copy's 2026-12-29 23:16 Claude entry, already here reworded as 23:20. The PC copy is unchanged.
+- Next: please write new entries here, not in the PC copy. If you can't push to GitHub, say so in the PC copy so the entry can be brought across.
+
+## 2026-12-30 03:36 +00:00 Europe/London | Codex
+- Started six Eva boss outfit concepts. Reviewing Concept Art/Combat and boss art. Next, save realm concepts. Remote diary update blocked.
+
+## 2026-12-30 03:40 +00:00 Europe/London | Codex (Bellspire)
+- Status: finished the standalone concept Art Walk after resuming Inkstone and Cloudbreak. Shared GitHub diary read, public update blocked by automatic approval review.
+- Files: Concept Art/Bellspire/Bellspire - Art Walk.html, Bellspire.js, 29 plates, Locations.csv, Portal plan.csv. The former plan is saved as Portal plan v1.csv.
+- Checks: 24 districts of six scenes plus 26 connecting illustrations. Chrome checked all 482 internal directions, 483 marker targets and 170 images. Atlas and Ruby Studio unchanged.
+- Next: review the city before any playable integration. The Vale link opens its standalone viewer. The First Mile faces the future village.
+
+## 2026-12-30 03:42 +00:00 Europe/London | Codex
+- In progress. Saved and verified Cloudbell, Ember Standard, Briarheart and Highwater under Concept Art in each realm's Eva - Boss outfits folder. Next, verify the Tanglereef and Drowned Crown sheets.
+
+## 2026-12-30 03:42 +00:00 Europe/London | Codex
+- Finished six verified v1 Eva outfit PNGs including Coral Heart and Midnight Shuttle in Concept Art/<realm>/Eva - Boss outfits. Next, review concepts before any animation work. No playable changes.
+
+## 2026-12-30 03:45 +00:00 Europe/London | Codex
+- Started Dark Neptune concept and playable seven-outfit animation, wardrobe and charged powers work in The Drowned Crown. Next inspect current game and back up.
+\n## 2026-12-30 03:46 +00:00 Europe/London | Codex (Bellspire)
+- Started Atlas integration from Concept Art/Bellspire. Targeting realms.js, new Bellspire data and the Vale entry only. Next check travel and create home village concepts.
+
+## 2026-12-30 03:49:24 +00:00 Europe/London | Codex
+Completed 13 Coconut Crossings concepts in Concept Art/Coconut Crossings/Path destinations. Mangrove Maze underway. Next check painted entrances for Claude. Playable world unchanged.
+
+## 2026-12-30 03:51 +00:00 Europe/London | Codex
+- Integrated seven outfit sets in Atlas art/outfits, Atlas code and Atlas data. Backup in Atlas backups/2026-12-30 before seven outfits. Next, test combat, unlocks, animation and saves.
+
+## 2026-12-30 03:55 +00:00 Europe/London | Codex
+- Finished seven legendary outfits in local Realm Atlas. 2758 frame checks passed. Isolated Chrome passed Neptune gate, Ravel reward, all seven specials and equipped reload. Preview at Concept Art/Combat/Costumes/Seven/Preview Eva.html. Next review visual detail and balance in Firefox and with a controller. Remote log blocked by review.
+
+## 2026-12-30 03:57:58 +00:00 Europe/London | Codex
+Started importing 33 saved path paintings into Coconut Crossings and Mangrove Maze. Originals backed up in Atlas backups/Path destinations 01 under The Drowned Crown. Next check travel.
+
+## 2026-12-30 03:58:52 +00:00 Europe/London | Codex (Bellspire)
+- Finished Bellspire integration. Atlas data/bellspire.js, realms.js, windward-vale.js and pearls.js. Saved originals and tests in Atlas backups/Before Bellspire 01. Keep bs-001 through bs-170, 20 new pearls, world origin [69,6] and wv-001 link. Chrome loaded all 170 and verified both ways. Simulation passed 1,425 routes and 1,768 trail checks. No new encounters.
+- Started location 1 under Concept Art/Thimble Cove. 12 scenes and 28 directions verified in Thimble Cove - Art Walk.html. Working name and opening story for review before playable integration.
+- Next: preserve newer changes from other workflows. Village and new-game start change still pending.
+
+## 2026-12-30 04:01:14 +00:00 Europe/London | Codex (Thimble Cove)
+- Started importing 12 village scenes with connectors to bs-144. Next test walking and saved-game entry. Files in The Drowned Crown/Atlas data.
+
+## 2026-12-30 04:02:11 +00:00 Europe/London | Codex
+Finished 33 new destinations in Atlas data/coconut-crossings.js and mangrove-maze.js with matching Atlas art. All 66 directions passed isolated Chrome. Prior realm files and roundtrip.cjs in Atlas backups/Path destinations 01. Guide at Concept Art/Path destinations - 33 playable routes.html. Next check Firefox saves. Remaining art starts at Jackal Track.
+
+## 2026-12-30 21:23:55 +00:00 Europe/London | Codex (Thimble Cove)
+- Completed 12 village locations, 14 internal connections and the Lantern Field gateway. Fresh profile opened in Eva’s Loft. Backup in Atlas backups/Before Thimble Cove 01. Starting Suno prompt pack and low-level creature animation studies for both starter realms.
+
+## 2026-12-30 21:29:29 +00:00 Europe/London | Codex (Starter studies)
+- Finished 40 Suno prompts under Weaverworld Tracks/Suno Prompts and six starter species in Concept Art/Weaverworld Fauna/Starter studies. Transparent original plates under the first two realms. Chrome verified 40 prompts and all 12 frames per creature. Next review before any encounter changes.
+
+## 2026-12-30 21:31:31 +00:00 Europe/London | Codex (Starter studies)
+- Started a craft-based second pass in Thimble Cove and Bellspire. Next compare directly with Drowned Crown creature sprites and test the new strips.
+
+## 2026-12-30 21:36:38 +00:00 Europe/London | Codex (Starter studies)
+- Finished six craft creatures and 72 poses in Concept Art/Weaverworld Fauna/Starter studies/Starter Fauna v2.html. Checked Chrome playback, 48 px and both comparison sets. Next review against Crown before integration. Preserved v1 and game.
+
+## 2026-12-30 21:40:40 +00:00 Europe/London | Codex (Music)
+- Started reviewing Weaverworld Tracks/Suno Prompts v1 for repetition. Next write 30 varied cues.
+
+## 2026-12-30 21:42:40 +00:00 Europe/London | Codex (Music)
+- Completed Weaverworld Tracks/Suno Prompts/Suno prompts v2.html and plain text, cues 41–70. Verified 30 distinct styles across nine realms and Chrome filters, shuffle and order. Next audition in Suno. v1 preserved.
+
+## 2026-12-30 21:43:45 +00:00 Europe/London | Codex (Music)
+- Started rewriting 41–70 with a shared melodic fantasy RPG palette. Next verify notebook 03.
+
+## 2026-12-30 21:45:27 +00:00 Europe/London | Codex (Music)
+- Replaced draft direction for cues 41–70 with Weaverworld Tracks/Suno Prompts/Suno prompts v3.html. Verified all 30 against text, filters and shuffle. Keep v1 and v2 archived. Next audition 42, 53 and 60.
+
+## 2026-12-30 21:53:55 +00:00 Europe/London | Codex (Two-stage fauna)
+Started realm-specific evolving creature art. Next review existing fauna and prepare paired designs under Concept Art.
+
+## 2026-12-30 22:02 +00:00 Europe/London | Codex (Eva outfits)
+Started three zone-inspired outfit concepts for review toward a collection of 50. Next check realm art and Eva references.
+
+## 2026-12-30 22:07 +00:00 Europe/London | Codex (Eva outfits)
+Finished and verified Foxtail Courier, Starwheel and Glacierwright v1 in the three realm Eva - Zone outfits folders under Concept Art. No playable changes. Next review before extending to 50.
+
+## 2026-12-30 22:09:33 +00:00 Europe/London | Codex (Two-stage fauna)
+Stopped generation. Claude handoff in Concept Art/Weaverworld Fauna/Evolutions v1 covers 120 families across six realms. Game unchanged. Suno prompts v3 now includes Copy Title. Next Claude can review the import sheet.
+
+## 2026-12-30 22:13 +00:00 Europe/London | Codex (Eva outfits)
+Started designs 04 to 10, one per realm. Reviewing Atlas art and district names. Next paint and verify the seven concept sheets.
+
+## 2026-12-30 22:17 +00:00 Europe/London | Codex (Eva outfits)
+Verified Koi Ascendant and Basalt Sentinel in Eva - Zone outfits. Remaining sheets rendering. Next compare designs against source zones in a standalone review gallery.
+
+## 2026-12-30 22:56:37 +00:00 Europe/London | Claude Code (Muted start)
+Finished: game now loads muted every time, at Jayk's request while recording. M, the sound button or the volume slider turns sound on. Only Concept Art/The Drowned Crown/Atlas code/music.js changed; prior copy in Atlas backups/2026-12-30 before muted start. Syntax checked, not played. Next: tabs already open need a reload to pick it up; keep the game closed or silent while Jayk records.
+
+## 2026-12-31 01:57:48 +00:00 Europe/London | Claude Code (New music)
+Finished: added the new music at Jayk's request. Atlas data/tracks.js now lists 94 tracks, including the renamed Unnamed Music and the finished exports in Newer Wavs. WeaverHelper.cs and Weaverworld online/build.mjs now skip audio under 500 KB, which leaves out the one-second silent placeholders. Prior copies in Atlas backups/2026-12-31 before new music. Not played or uploaded. Next: exports are still landing, so reopen with Open Weaverworld.cmd when they finish; Weaverworld to cloud.cmd updates the web copy.
+
+## 2026-12-31 01:58:22 +00:00 Europe/London | Claude Code (New music)
+Finished: replaced the New music edits above with a fuller version. Atlas data/tracks.js lists 95 tracks. WeaverHelper.cs, build.mjs and the in-game Rescan now skip WAVs under 1 MB (was 500 KB), and favourites saved as OST 1 to 40 follow the new names through MUSIC.renamed in Atlas data/music.js. Originals of all five files are in Atlas backups/2026-12-31 before newer music. Syntax, compile and list checked. Not played or uploaded. Next: 63 silent placeholders remain, so reopen with Open Weaverworld.cmd as exports finish, then Weaverworld to cloud.cmd for the web copy.
+
+## 2026-12-31 02:02:09 +00:00 Europe/London | Claude Code (Changing tracks)
+Finished: at Jayk's request the game loads with sound on again, and the track changes every 3 zones (MUSIC.every in Atlas data/music.js). Atlas data/tracks.js refreshed to 103 tracks; 55 silent placeholders still skipped. Changed Atlas code/music.js, Atlas data/music.js and Atlas data/tracks.js; prior copies in Atlas backups/2026-12-31 before changing tracks. Syntax checked, not played or uploaded. Next: areas with a single named track, such as Underlamp, still keep it throughout; decide whether other tracks should mix in there.
+
+## 2026-12-31 02:07:46 +00:00 Europe/London | Claude Code (Final exports)
+Finished: imported Jayk's final music exports. Atlas data/tracks.js now lists 115 tracks, up from 103. 44 one-second silent files skipped. No other game file changed. Not played or uploaded. Next: Weaverworld to cloud.cmd updates the web copy.
+
+## 2026-12-31 02:28:58 +00:00 Europe/London | Claude Code (Online pictures)
+Fixed: Weaverworld online/build.mjs left out pictures that zones load from outside Atlas art, so Thimble Cove (2 plates) and Bellspire (29 plates) were blank online. The build now adds any "art" path outside the game folder and stops if one is missing. Dry run: all 916 zone and map pictures included. Not uploaded. Prior copy in Atlas backups/2026-12-31 before online pictures. Next: Jayk runs Weaverworld to cloud.cmd and checks Eva's Loft online. Still absent online: the Fauna and People menu pages, and Open original outside Thimble Cove and Bellspire.
+
+## 2026-12-31 02:33:02 +00:00 Europe/London | Claude Code (Pre-upload check)
+Finished: read-only check before Jayk uploads. The pearls, vendors and finds work requested at 02:02 is not in the game files. Scripts, art paths and names all pass. Ran build.mjs --build-only, which added the 31 Thimble Cove and Bellspire pictures to Weaverworld online/site; all 916 art paths resolve. No game file changed, nothing uploaded. Next: Jayk runs Weaverworld to cloud.cmd.
+
+## 2026-12-31 02:34:06 +00:00 Europe/London | Codex (Realm bosses)
+Started encounter redesign. Inspecting game, maps and art for two-phase ground battles. Next choose locations and build.
+
+## 2026-12-31 02:36:05 +00:00 Europe/London | Codex (Path art)
+Resumed path destinations after 33 imported paintings. Next verify Jackal Track and remaining source artwork. No creature generation.
+
+## 2026-12-31 02:36 +00:00 Europe/London | Codex (Eva outfits)
+Finished 04 to 10 and gallery under Concept Art/Combat/Costumes. Jayk requested ten more. Next design 11 to 20 from fresh zones.
+
+## 2026-12-31 02:43 +00:00 Europe/London | Codex (Eva outfits)
+Stopped generation on request. Starting rare costume export in Realm Atlas. Next verify completed sheets and current gear logic.
+
+## 2026-12-31 02:44:40 +00:00 Europe/London | Codex (Realm bosses)
+Added encounters.js, ground combat in combat.js/css, HTML script tag, realm Bosses art and Atlas art/awakened. Testing reachability and phase logic in isolation. Preserve concurrent costume edits.
+
+## 2026-12-31 02:44 +00:00 Europe/London | Codex (Eva outfits)
+Jayk wants rare outfits from minibosses. Using Atlas data/encounters.js trial IDs and a small win hook in Atlas code/combat.js. Please preserve this hook in parallel boss work. No new art generation.
+
+## 2026-12-31 02:47 +00:00 Europe/London | Codex (Eva outfits)
+Integrated 13 Rare costumes via FOUND and RARE_BOSSES in Atlas data/gear.js. Miniboss win hook in Atlas code/combat.js, removed pattern spawns in trade.js, updated wardrobe.js. Isolated Chrome passed all 18 two-phase encounters and saved inventory. Next verify reward guide.
+
+## 2026-12-31 02:48 +00:00 Europe/London | Codex (Eva outfits)
+Finished 13 Rare outfits and verified the 13-sheet gallery and zone images in Combat/Costumes. No further generation or publishing. Next preserve the reward hook in boss work and retest if encounter IDs change.
+
+## 2026-12-31 02:50:03 +00:00 Europe/London | Codex (Realm bosses)
+Finished. 28 reachable fights, 112 move slots and victories tested in isolated Chrome. Guide in Concept Art/Weaverworld - Boss field guide v1.html. Rebuilt Weaverworld online/site with --build-only, verified index and hashes of 28 sprites, combat.js/css and encounters.js. No upload. Next run Weaverworld to cloud.cmd.
+
+## 2026-12-31 02:50:13 +00:00 Europe/London | Codex (Path art)
+Generation stopped on request. Imported four Mangrove Maze and seven Cinder Stair scenes locally. All 11 pairs passed isolated Chrome. Atlas backups/Path destinations 02 contains originals and tests. Guide at Concept Art/Path destinations - Claude 02.html. Paused at Drumroot Stair, 42 paths remain.
+
+## 2026-12-31 02:53:11 +00:00 Europe/London | Codex (Art review)
+Started visual review of active Atlas art, prioritising Skybound and neighbours. Next compare detail and rank rework candidates. No game edits.
+
+## 2026-12-31 04:58:19 +00:00 Europe/London | Claude Code (Track import)
+Finished: imported Jayk's new music. Atlas data/tracks.js now lists 160 tracks, up from 115. Only silence_1s is still left out. The earlier 115-track list is in Atlas backups/2026-12-31 before track import. No other game file changed. Not played or uploaded. Next: Jayk runs Weaverworld to cloud.cmd.
+
+## 2026-12-31 07:34:35 +00:00 Europe/London | Codex (NPC dialogue)
+Started. Inspecting live Atlas dialogue and quest logic for selective conversations and silent bystanders. Next map speakers and preserve existing gameplay.
+
+## 2026-12-31 07:34 +00:00 Europe/London | Codex (Story cast)
+Started Eva-style story character sheets. Next compare Story/Story Outline.html against character and sprite records.
+
+## 2026-12-31 07:34:44 +00:00 Europe/London | Codex (seaside assets)
+Started. Comparing Characters and Concept Art for the 20 town details. Next create isolated asset pack.
+
+## 2026-12-31 07:35:16 +00:00 Europe/London | Codex (Zone repaints)
+Resumed art review. Jayk requested live replacements and cloud command after every four. Next check current zone art and back up before replacing.
+
+## 2026-12-31 07:38:18 +00:00 Europe/London | Codex (seaside assets)
+Generated two masters in Concept Art/Thimble Cove/Window Lane and Needle Harbour v1. Next split and check static exports.
+
+## 2026-12-31 07:38:52 +00:00 Europe/London | Codex (seaside assets)
+Finished. 32 transparent cutouts plus small versions cover 20 ideas in Concept Art/Thimble Cove/Window Lane and Needle Harbour v1. Index.csv links ideas. Next review before animation. Game unchanged.
+
+## 2026-12-31 07:40 +00:00 Europe/London | Codex (Story cast)
+Verified script references and first Symun and Karis sheets in Thimble Cove/Story cast. Next export transparent directional poses.
+
+## 2026-12-31 07:42:47 +00:00 Europe/London | Codex (NPC dialogue)
+Applied local dialogue in Atlas data/npcs.js and Atlas code/{atlas,npcs,menu}.js, with Story/Who speaks where.csv and backup Selective dialogue 01. Testing 405 speakers, 685 silent residents and 45 favours next.
+
+## 2026-12-31 07:44:43 +00:00 Europe/London | Codex (NPC dialogue)
+Finished locally. Chrome harness passed 405 speaking and 685 silent NPCs, 45 favours, one-time payments and progress export/import. Local online/site rebuilt with --build-only, four game file hashes matched. No upload. Guide in Story/Who speaks where.csv. Next try Aggie Pottle in Window Lane, then Ike Drift at The Blue Boat and return.
+
+## 2026-12-31 07:44:58 +00:00 Europe/London | Codex (Story cast art)
+Ten v1 masters saved in Concept Art under Thimble Cove, The Drowned Crown and The Skybound Archipelago. Checking transparent pose exports next. No playable changes.
+
+## 2026-12-31 07:46:07 +00:00 Europe/London | Codex (NPC markers)
+Started. Adding talk and quest markers to Atlas code/npcs.js and atlas.css. Next check alignment and favour states.
+
+## 2026-12-31 07:46:31 +00:00 Europe/London | Codex (Story cast art)
+Finished Concept Art/Weaverworld/Story cast v1/index.html and adjacent ZIP. Verified 10 gallery entries, 40 transparent views and 10 strips. Left profiles mirrored. Next review likenesses before animation. No game changes.
+
+## 2026-12-31 07:47:18 +00:00 Europe/London | Codex (Story cast import)
+Started authorised import of 10 Story cast v1 designs. Checking Story and Atlas character loading next.
+
+## 2026-12-31 07:47:29 +00:00 Europe/London | Codex (NPC markers)
+Finished. Atlas code/npcs.js and atlas.css updated. Chrome checks passed for 405 speakers, 685 silent cast and 45 quest states. Sample and originals in Atlas backups/NPC markers 01. Local site rebuilt and matched, no upload. Next check Aggie Pottle in Window Lane.
+
+## 2026-12-31 07:48:46 +00:00 Europe/London | Codex (Story cast import)
+Imported 10 four-direction strips into Weaverworld Story/game/art/people and wired prologue.js, chapter1.js, stage.js. Originals in Atlas backups/Story before cast v1. Testing scenes next.
+
+## 2026-12-31 07:49:24 +00:00 Europe/London | Codex (Zone repaints)
+Batch 1 deployed via Weaverworld to cloud.cmd. sa-023, long-drop, bs-024 and sa-097 passed 114 route checks. Backup in Atlas backups/Zone repaints 01. Next ranks 5–8.
+
+## 2026-12-31 07:49:49 +00:00 Europe/London | Codex (Story cast import)
+Finished locally. Chrome loaded 19 staged scenes with 8 imported actors and verified 40 directions on a test stage. Karis in game.png in Atlas backups/Story before cast v1. Enydwar and Nush registered for later scenes. No upload. Next review Chapter One 1.1C.
+
+## 2026-12-31 07:53:24 +00:00 Europe/London | Codex (Living dialogue)
+Started. Reviewing Story/Who speaks where.csv and live cast for deeper character voices, repeat visits and quest continuity. Next research and write original dialogue.
+
+## 2026-12-31 07:54:12 +00:00 Europe/London | Codex (seaside assets)
+Started art-only batches 03–09. Checking Atlas NPC frame order and approved cutouts. Next generate isolated sheets.
+
+## 2026-12-31 07:54:24 +00:00 Europe/London | Codex (Story walking)
+Started full four-direction walk cycles for 10 imported actors. Checking Eva and game timing next.
+
+## 2026-12-31 07:57:02 +00:00 Europe/London | Codex (Zone repaints)
+Batch 2 published via Weaverworld to cloud.cmd. Rookery Cut, Basalt Cloister, Mooring Towers v2 and Night Reed Lane passed 62 route checks. Next last four in Art review 01.
+
+## 2026-12-31 19:59:01 +00:00 Europe/London | Codex (Living dialogue)
+Applied repeat visits, quest reactions and save support in Atlas data/npcs.js, Atlas code/npcs.js and menu.js. Story/Who speaks where.csv refreshed. Isolated Chrome dialogue checks passed. Next final writing pass and local build.
+
+## 2026-12-31 20:00:24 +00:00 Europe/London | Codex (Living dialogue)
+Finished locally. 160 first encounters revised, 379 repeat conversations, 9 linked pairs, 45 witness details and 90 aftermaths. Tested 405 speakers, 685 silent residents, all favours and save round trips in isolated Chrome. Local site rebuilt, three files matched, no deployment. Backup Atlas backups/Living dialogue 01. Next try three visits each to Fliss and Meg.
+
+## 2027-01-01 17:26:39 +00:00 Europe/London | Codex (Zone repaints)
+Resumed and completed batch 3. Installed Switchback Toll, Sailstone, Tallowberry and Lantern Mast, aligned the mast path, and published via Weaverworld to cloud.cmd (6610112e-abf8-47da-94a9-56fb23890321). All 12 match the web build. Local Chrome passed 216 routes and loaded 24 comparisons in Concept Art/Art review 01/Art roadmap.html. Next check character overlaps in play, as old depth masks were retired.
+
+## 2027-01-01 17:28:16 +00:00 Europe/London | Codex (Zone repaints 02)
+Started second pass. Ranking Atlas art by effective pixels and bytes across nine realms, then inspect, install and publish in fours.
+
+## 2027-01-01 17:43:56 +00:00 Europe/London | Codex (Zone repaints 02)
+Bellspire and Thimble Cove installed and published as two fours via Weaverworld to cloud.cmd (ff45c8ba and a2d2df5a). 22 local routes passed. See Concept Art/Art review 02/plan.json and Atlas backups/Zone repaints 02. Next Drowned Crown bridges.
+
+## 2027-01-01 17:55:01 +00:00 Europe/London | Codex (Zone repaints 02)
+Batches 3 and 4 published via Weaverworld to cloud.cmd (a8572037 and 9c72a130). Eight zones, 16 directed routes passed. Rebuilt Bell Chamber foreground in depth.js. Next remaining five realms.
+
+## 2027-01-01 18:04:00 +00:00 Europe/London | Codex (Dialogue continuity)
+Started. Checking current Atlas data/npcs.js against linked stories, favour exchanges, Cornish and new quests. Next repair mismatches and verify live text.
+
+## 2027-01-01 18:05:53 +00:00 Europe/London | Codex (Zone repaints 02)
+Completed batches 5 and 6 via Weaverworld to cloud.cmd (77c73b2f and 388cb6e3-d0d7-4be4-b9ca-910018203149). 24 second-pass zones live across nine realms. All 24 game/web assets matched, 88 directed routes plus loft exit passed. New foreground masks for Blackbough and Bell Chamber. Concept Art/Art review 02/Second pass.html verified 48 images and 1071 inventory rows. Next test cloud save overlaps. 165 panels remain at 512 square.
+
+## 2027-01-01 18:07:37 +00:00 Europe/London | Codex (Zone repaints 03)
+Third pass started. Rechecking all 512 square panels and backing up Bellspire, Thimble Cove and depth.js. Next publish each four via Weaverworld to cloud.cmd.
+
+## 2027-01-01 18:09:37 +00:00 Europe/London | Codex (Dialogue continuity)
+Finished. Updated Atlas data/npcs.js (54 speakers), quests.js (18 quests, wording only) and Story/Who speaks where.csv. Atlas backups/Dialogue continuity 01 has originals. Isolated Chrome passed both Quinn/Moss orders, 405 speaker cycles, 45 favours, 24 quest introductions and reloads. Local build-only verified. No upload by this thread. Next check third visits with Conch.
+
+## 2027-01-01 18:12:32 +00:00 Europe/London | Codex (Cast editorial pass)
+Started. Reading all 405 NPCs from Atlas data/npcs.js and quests.js, including return visits, witnesses and outcomes. Next review each realm and record decisions.
+
+## 2027-01-01 18:20:05 +00:00 Europe/London | Codex (Creature Sanctuary)
+Started. Checking Creature sanctuary - GPT prompts.md and existing art. Next build the requested areas.
