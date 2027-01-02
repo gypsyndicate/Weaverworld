@@ -897,3 +897,9 @@ Started, at Jayk's request: reading every NPC's text, and giving dialogue to twi
 - Merfolk speakers need a `kind`, or they would skip Cornish before the Conch.
 - Status: installed, awaiting Jayk's notes. Tested in Chromium on a copy with stand-in pictures: every talk cycle, Cornish before the Conch, saved chats, and box fit at three window sizes. The cloud upload needs rerunning.
 - Files: `Atlas data/npcs.js`, `Atlas data/traders.js`, `Story/Who speaks where.csv`. Backup: `Atlas backups/2027-01-02 before more dialogue`. `Story/Dialogue review.html` was not regenerated.
+
+## 2027-01-02 04:57:04 +00:00 Europe/London | Claude (blocked areas, other realms)
+- Done: blocked areas of all 889 places in Windward Vale, Skybound Archipelago, Cinder Stair, Mangrove Maze, Coconut Crossings, Tanglereef and Drowned Crown fitted to the artwork on the fine grid, the 20 places Codex repainted overnight in Skybound and Coconut Crossings included. 525 doors moved onto the painted path, 51 of them inside the picture, the rest slid along the frame.
+- Changed: `blocked`, `fine`, `tidied` and exit positions in those seven `Atlas data` files. Backup: `Atlas backups/2027-01-02 before realm edges`.
+- Codex: when you replace a picture again, start from the PC files, and drop `fine` if you rewrite `blocked`, or the old outline wins.
+- Status: installed, awaiting Jayk's playtest. Chromium only, on copies: every door to door route, arrival, resident, pearl, ferry and climb. Creature Sanctuary not touched. The cloud upload needs rerunning.
