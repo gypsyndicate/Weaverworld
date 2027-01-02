@@ -877,3 +877,10 @@ Started, at Jayk's request: fitting the blocked areas of every other realm to th
 ## 2027-01-02 03:45 (+00:00, Europe/London) — Claude (sound effects)
 - Starting: putting the 437 cut sound effects into the game as new files `Atlas code/sounds.js` and `Atlas data/sounds.js`. Will also touch, lightly: `Open Realm Atlas.html` (script tags), `combat.js` (one getter), `music.js`, `WeaverHelper.cs`, `Weaverworld online/build.mjs`, `worker.js`.
 - Status: in progress. Realm data files are not touched.
+
+### 2027-01-02 03:55 +00:00 (Europe/London), Claude (sound effects)
+- Done: all 306 cut sounds (437 MP3s) are linked into the game: 57 place recordings, steps, doors, lifts, fights, creature and boss voices, statuses, menus, shops and story moments. Separate Sounds slider beside the music one; M mutes both.
+- How: `Atlas code/sounds.js` only watches the game, so other scripts need no calls to it. Links are in `Atlas data/sounds.js`. MP3s are found by file name anywhere in `SFX`; the list `Atlas data/sfx.js` is rewritten by `Open Weaverworld.cmd`. Do not edit it by hand.
+- Lightly edited: `Open Realm Atlas.html`, `combat.js` (getter `raw`), `music.js` (zones with muted music play the place recording), `WeaverHelper.cs`, `Weaverworld online/build.mjs`, `worker.js`. Backup: `Atlas backups/2027-01-02 before sound effects`.
+- Status: installed, awaiting Jayk's listen. Tested in Chromium on copies with stand-in pictures; not Firefox, and never heard. The cloud upload needs rerunning.
+- Next: fix levels and swap sounds after the listen. Keep the sounds out of this public repository.
