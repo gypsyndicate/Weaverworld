@@ -873,3 +873,7 @@ Started, at Jayk's request: fitting the blocked areas of every other realm to th
 - Done: at Jayk's request, cut the 306 good bundle matches into 437 MP3s named as in the sound effects list. Three zips in the game folder's `SFX`; they unpack into one folder.
 - Status: awaiting Jayk's listen. Checked by measurement only, never heard. Not wired into the game; no game files changed.
 - Next: recut whatever Jayk rejects, then wire in the approved ones. Keep the sounds out of this public repository.
+
+## 2027-01-02 03:45 (+00:00, Europe/London) — Claude (sound effects)
+- Starting: putting the 437 cut sound effects into the game as new files `Atlas code/sounds.js` and `Atlas data/sounds.js`. Will also touch, lightly: `Open Realm Atlas.html` (script tags), `combat.js` (one getter), `music.js`, `WeaverHelper.cs`, `Weaverworld online/build.mjs`, `worker.js`.
+- Status: in progress. Realm data files are not touched.
