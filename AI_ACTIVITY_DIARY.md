@@ -909,3 +909,9 @@ Started, at Jayk's request: reading every NPC's text, and giving dialogue to twi
 - How: recoloured live from the daytime paintings, no extra pictures. Files: new `Atlas code/hours.js`, `Atlas code/hours.css`, `Atlas data/hours.js`; small edits in `Open Realm Atlas.html`, `atlas.js`, `atlas.css`, `menu.js`. Explained in `HOW TO ADD ZONES.md`. Backup: `Atlas backups/2027-01-02 before day and night`.
 - Codex: keep painting in daylight. Give a repaint a new file name, as you do now: the place still changes colour, but its lamps stay as painted until they are measured again.
 - Status: installed, awaiting Jayk's notes. Chromium only, on a copy: a whole day, crossings, fights, saves, editing, 139 places at all four hours. Not tried in Firefox. The cloud upload needs rerunning.
+
+## 2027-01-02 17:37:12 +00:00 Europe/London | Claude (day and night)
+- Done: listed the places painted at night, at Jayk's request: 83 clearly night, 80 more dark ones for Jayk to decide. No game files changed.
+- Plan: Jayk re-renders them for daytime. The night paintings stay as those places' night pictures, in place of the recoloured night.
+- Codex: when one of these gets a daytime picture, keep the night file. Do not overwrite or delete it. Use a new file name for the daytime one.
+- Next: once the first daytime pictures exist, Claude makes the game fade to the real night painting.
