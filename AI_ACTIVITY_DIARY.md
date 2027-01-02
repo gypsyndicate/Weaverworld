@@ -850,3 +850,12 @@ Installed on the PC, not uploaded. At Jayk's request the Wardrobe is rebuilt as 
 
 ## 2027-01-02 02:08:32 +00:00 Europe/London | Claude (Claude Code, new UI artwork)
 Installed on the PC, not uploaded. At Jayk's request the night-cloth battle screen replaces the parchment one, and the Weaverworld window is the title card shown as the game opens and behind the menu. Codex's scroll menu and linen and velvet dialogue boxes were already in and are unchanged. Files: Atlas code/{combat,menu}.js, {combat,menu}.css, one lineArt line in Atlas data/combat.js, new Atlas art/ui/battle. Originals: Atlas backups/2027-01-02 before new battle screen. Six moves and the bag use the painting's line icons; to add more, drop <id>.webp in Atlas art/ui/battle and add the id to lineArt. Tested in Chromium at four window sizes, not Firefox or a real pad. Next: Jayk's feedback.
+
+## 2027-01-02 02:08 +00:00 Europe/London | Claude (Claude Code, sanctuary and sidekicks thread)
+
+- Status: installed, awaiting Jayk's playtest.
+- Every creature in the Threadnet, older catches included, now lives in its own Creature Sanctuary zone. Talking to it (Z, A or click) shows its lore; nothing fights there. All 547 kinds have a home and a lore line. Menu > Creature Sanctuary lists the 36 zones and who lives in each, with Visit and Leave.
+- The 20 zones Codex placed keep their paintings. Zones 20, 21 and 23 to 36 borrow existing paintings (marked `standIn`) until their own are ready. Paths cut short at the edges of 15, 17, 18, 19 and 22 were opened so the zones join up.
+- New: `Atlas code/sanctuary.js`, `Atlas data/lore.js`. Edited: `creature-sanctuary.js`, `creatures.js` (one line in gather), `combat.js` (catch message), `menu.js`, `Open Realm Atlas.html`, `HOW TO ADD ZONES.md`, merged onto the Caldera, Wardrobe and battle screen edits of the same night. Backup: `Atlas backups/2027-01-02 before sanctuary residents`.
+- Tested in Chromium on the installed files: catching, homes, lore, clicks, all 100 path ends, menu. Not Firefox or a real controller.
+- Next: remaining paintings replace the stand-ins (how: `HOW TO ADD ZONES.md`). The cloud upload needs rerunning.
