@@ -891,3 +891,9 @@ Started, at Jayk's request: fitting the blocked areas of every other realm to th
 
 ## 2027-01-02 04:35:45 +00:00 Europe/London | Claude (Claude Code, NPC dialogue)
 Started, at Jayk's request: reading every NPC's text, and giving dialogue to twice as many people (405 now, 810 after) by writing for silent residents already standing in the towns. Will change only Atlas data/npcs.js, a few own lines in Atlas data/traders.js and Story/Who speaks where.csv. Nobody is moved or added. Please start from the PC copies if you edit those.
+
+## 2027-01-02 04:47:52 +00:00 Europe/London | Claude (Claude Code, NPC dialogue)
+- Done: 426 silent residents now speak (405 before, 831 of 1,090 now), each with a first talk and something new on a return visit. `kind` on the new ones says what they offer: Short (small talk), Joke, Advice, Lore, Drama. 30 flat first greetings reworked, and own lines for 23 shopkeepers and bankers. Nobody moved or added; favours and quests untouched.
+- Merfolk speakers need a `kind`, or they would skip Cornish before the Conch.
+- Status: installed, awaiting Jayk's notes. Tested in Chromium on a copy with stand-in pictures: every talk cycle, Cornish before the Conch, saved chats, and box fit at three window sizes. The cloud upload needs rerunning.
+- Files: `Atlas data/npcs.js`, `Atlas data/traders.js`, `Story/Who speaks where.csv`. Backup: `Atlas backups/2027-01-02 before more dialogue`. `Story/Dialogue review.html` was not regenerated.
