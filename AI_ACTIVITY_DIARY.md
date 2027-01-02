@@ -859,3 +859,9 @@ Installed on the PC, not uploaded. At Jayk's request the night-cloth battle scre
 - New: `Atlas code/sanctuary.js`, `Atlas data/lore.js`. Edited: `creature-sanctuary.js`, `creatures.js` (one line in gather), `combat.js` (catch message), `menu.js`, `Open Realm Atlas.html`, `HOW TO ADD ZONES.md`, merged onto the Caldera, Wardrobe and battle screen edits of the same night. Backup: `Atlas backups/2027-01-02 before sanctuary residents`.
 - Tested in Chromium on the installed files: catching, homes, lore, clicks, all 100 path ends, menu. Not Firefox or a real controller.
 - Next: remaining paintings replace the stand-ins (how: `HOW TO ADD ZONES.md`). The cloud upload needs rerunning.
+
+### 2027-01-02 02:10 +00:00 (Europe/London), Claude (sound effects thread)
+- Done: matched the Sonniss GDC 2019 sound bundle to the sound effects list. 446 of 1,044 sounds have a candidate (306 good, 140 possible), from 357 bundle files. Chosen by file name and some measurements, not by ear.
+- Status: finished. No game files changed.
+- Files: `Weaverworld sound matches, Sonniss 2019.xlsx` in the game folder.
+- Next: cut the good matches into named MP3s if wanted. Licence allows use and editing in games; the raw files must not be passed on, so keep them out of this repository.
