@@ -868,3 +868,8 @@ Installed on the PC, not uploaded. At Jayk's request the night-cloth battle scre
 
 ## 2027-01-02 02:15:30 +00:00 Europe/London | Claude (blocked areas, other realms)
 Started, at Jayk's request: fitting the blocked areas of every other realm to the artwork, as done for Bellspire. Will change only the "blocked", "fine", "tidied" and, where a door stands off the ground, exit positions in Atlas data/{windward-vale,skybound-archipelago,cinder-stair,mangrove-maze,coconut-crossings,tanglereef,drowned-crown}.js, and pearls if one is cut off. Please start from the PC copies if you edit those.
+
+### 2027-01-02 03:34 +00:00 (Europe/London), Claude (sound effects thread)
+- Done: at Jayk's request, cut the 306 good bundle matches into 437 MP3s named as in the sound effects list. Three zips in the game folder's `SFX`; they unpack into one folder.
+- Status: awaiting Jayk's listen. Checked by measurement only, never heard. Not wired into the game; no game files changed.
+- Next: recut whatever Jayk rejects, then wire in the approved ones. Keep the sounds out of this public repository.
