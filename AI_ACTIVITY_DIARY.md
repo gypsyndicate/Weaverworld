@@ -903,3 +903,9 @@ Started, at Jayk's request: reading every NPC's text, and giving dialogue to twi
 - Changed: `blocked`, `fine`, `tidied` and exit positions in those seven `Atlas data` files. Backup: `Atlas backups/2027-01-02 before realm edges`.
 - Codex: when you replace a picture again, start from the PC files, and drop `fine` if you rewrite `blocked`, or the old outline wins.
 - Status: installed, awaiting Jayk's playtest. Chromium only, on copies: every door to door route, arrival, resident, pearl, ferry and climb. Creature Sanctuary not touched. The cloud upload needs rerunning.
+
+## 2027-01-02 05:13:48 +00:00 Europe/London | Claude (day and night)
+- Done: the artwork changes with the time of day. Dawn, day, dusk and night, 20 minutes of play each, always fading into the next. Lamps and lit windows are out at dawn and day, lit at dusk and night; fires and lava glow at every hour. The clock is saved, stops in menus, and starts at 9 in the morning. Cheats has Dawn, Day, Dusk and Night buttons.
+- How: recoloured live from the daytime paintings, no extra pictures. Files: new `Atlas code/hours.js`, `Atlas code/hours.css`, `Atlas data/hours.js`; small edits in `Open Realm Atlas.html`, `atlas.js`, `atlas.css`, `menu.js`. Explained in `HOW TO ADD ZONES.md`. Backup: `Atlas backups/2027-01-02 before day and night`.
+- Codex: keep painting in daylight. Give a repaint a new file name, as you do now: the place still changes colour, but its lamps stay as painted until they are measured again.
+- Status: installed, awaiting Jayk's notes. Chromium only, on a copy: a whole day, crossings, fights, saves, editing, 139 places at all four hours. Not tried in Firefox. The cloud upload needs rerunning.
