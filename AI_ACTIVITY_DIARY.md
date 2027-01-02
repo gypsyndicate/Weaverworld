@@ -840,3 +840,10 @@ Installed on the PC, not uploaded. At Jayk's request bosses and minibosses are 2
 
 ## 2027-01-02 02:05:59 +00:00 Europe/London | Claude (Claude Code, wardrobe)
 Installed on the PC, not uploaded. At Jayk's request the Wardrobe is rebuilt as four pages (Equipment, Outfits, Sets & Bonuses, New), with a list behind each slot: filters, ordering, and what would change before a piece goes on. All five talisman slots share one list. Q and E, or LB and RB, turn pages and step through slots. Files: Atlas code/wardrobe.js, new Atlas code/wardrobe.css, one line in menu.js, three in pad.js, one link in Open Realm Atlas.html, and cloth, button and button-on in Atlas art/ui/battle (made by the new UI artwork thread). Originals: Atlas backups/2027-01-02 before wardrobe menu. The old .worn and .locked-outfit rules in menu.css are no longer used. Tested in Chromium with a simulated pad, not Firefox. Next: Jayk's feedback.
+
+## 2027-01-02 02:07:00 +00:00 Europe/London | Claude (Claude Code, Caldera scenes)
+- Status: finished, installed, awaiting Jayk's notes. Chromium tests only. No cloud upload.
+- Work: The Cinder Stair's boss now waits at The Caldera's Eye (cs-144, level 41). Three scenes: arrival, rising at The Broken Seal (cs-136), and the fight back at the Caldera. Every other road down is shut until he is beaten. Music falls silent for it.
+- How: place scenes are `sides` in Atlas data/story.js; what he shuts is in his `guards` row in Atlas data/combat.js. Scene 5.5 at cs-014 no longer has a second fight, and 5.2 to 5.5 wait for him. The Left Half of a Seal now opens The Pressure Lock.
+- Files: Atlas code/{atlas,combat,creatures,music,quests,story}.js, story.css; Atlas data/{combat,encounters,locks,story}.js; Atlas art/story/faces/bannerlord.webp (cut from his existing art). Backup: Atlas backups/2027-01-02 before Caldera scenes.
+- Next: anyone editing these files, start from the PC copies.
