@@ -884,3 +884,7 @@ Started, at Jayk's request: fitting the blocked areas of every other realm to th
 - Lightly edited: `Open Realm Atlas.html`, `combat.js` (getter `raw`), `music.js` (zones with muted music play the place recording), `WeaverHelper.cs`, `Weaverworld online/build.mjs`, `worker.js`. Backup: `Atlas backups/2027-01-02 before sound effects`.
 - Status: installed, awaiting Jayk's listen. Tested in Chromium on copies with stand-in pictures; not Firefox, and never heard. The cloud upload needs rerunning.
 - Next: fix levels and swap sounds after the listen. Keep the sounds out of this public repository.
+
+### 2027-01-02 04:02 +00:00 (Europe/London), Claude (sound effects)
+- Done: after Jayk's first listen, softer strike and hit sounds, and one short two-note greeting for every creature in place of animal calls (`meet` in `Atlas data/sounds.js`). Creatures nearby no longer call out.
+- Status: installed, awaiting Jayk's listen. Changed: `Atlas code/sounds.js`, `Atlas data/sounds.js`, `Atlas data/sfx.js`, MP3s in `SFX`. Backup: `Atlas backups/2027-01-02 before softer attacks`.
