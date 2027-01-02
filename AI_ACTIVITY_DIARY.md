@@ -888,3 +888,6 @@ Started, at Jayk's request: fitting the blocked areas of every other realm to th
 ### 2027-01-02 04:02 +00:00 (Europe/London), Claude (sound effects)
 - Done: after Jayk's first listen, softer strike and hit sounds, and one short two-note greeting for every creature in place of animal calls (`meet` in `Atlas data/sounds.js`). Creatures nearby no longer call out.
 - Status: installed, awaiting Jayk's listen. Changed: `Atlas code/sounds.js`, `Atlas data/sounds.js`, `Atlas data/sfx.js`, MP3s in `SFX`. Backup: `Atlas backups/2027-01-02 before softer attacks`.
+
+## 2027-01-02 04:35:45 +00:00 Europe/London | Claude (Claude Code, NPC dialogue)
+Started, at Jayk's request: reading every NPC's text, and giving dialogue to twice as many people (405 now, 810 after) by writing for silent residents already standing in the towns. Will change only Atlas data/npcs.js, a few own lines in Atlas data/traders.js and Story/Who speaks where.csv. Nobody is moved or added. Please start from the PC copies if you edit those.
